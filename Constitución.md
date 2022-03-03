@@ -82,7 +82,10 @@ Además, bajo la asistencia y apoyo de un asistente virtual que, de forma humana
 | **RG3** | **Divisibilidad**    | La planificación y gestión inicial del proyecto resulta poco divisible y la coordinación de los miembros del grupo puede complicarse y perjudicar al avance inicial del proyecto                                         |
 | **RG3** | **Separación**       | Al tratarse de un proyecto realizado en pareja, existe la posibilidad de separación por motivos de cooperación, incompatibilidad temporal o otros desajustes por situaciones personales de cualquiera de los integrantes |
 
-## Costes Iniciales Previstos
+## Costes Equivalentes Previstos
+
+> Estos costes equivalen a los supuestos costes que acarrearía el proyecto.
+> Los costes reales son 0 tal y como indica el LI2.
 
 | ID     | Nombre                   | Descripcion                                   |
 | ------ | ------------------------ | --------------------------------------------- |
