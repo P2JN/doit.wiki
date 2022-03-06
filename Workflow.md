@@ -2,9 +2,16 @@
 
 ## planning
 Tareas, tableros y organización
-[click here](https://github.com/orgs/ISPP-Eventia/projects/1)
+[click here](https://github.com/orgs/P2JN/projects/1/views/1)
 
 ### issue templates
+* Backlog: Plantilla de backlog
+* Bug report: Reporte de un error en una funcionalidad
+* Change request: Petición de cambio de una funcionalidad existente
+* Planning: Planificación de la iteración
+* Retro: Retrospectiva de la iteración
+* Review: Review de la iteración
+* Story: Historias de usuario de desarrollo
 
 ### kanban
  Se usaran tableros Kanban para la gestión de los sprints e iteraciones
@@ -16,14 +23,14 @@ Tareas, tableros y organización
 
 ## working on issues
 ### creación
-- PM: crea tareas generales y las asigna a jefes de equipo o integrantes concretos
-- Jefes de equipo: pueden dividir y reasignar tareas a miembros de su equipo
+- En conjunto: se crean tareas generales y se dividen responsabilidades
+- Jefes de equipo: pueden dividir y restructurar sus tareas
 
 > nota: siempre se deben usar issue templates para mantener coherencia y consistencia entre tareas
 
 ### resolución
 - Las tareas se mueven de columna en los boards según el estado en el que están
-- Una vez terminadas se mantienen en review donde el jefe de equipo o PM deberan asegurar que se cumplen los criterios de aceptación
+- Una vez terminadas se mantienen en review donde el jefe de equipo deberan asegurar que se cumplen los criterios de aceptación
 
 ## branching, gitflow
 ![gitflow](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=62)
