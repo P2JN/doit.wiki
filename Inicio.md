@@ -114,10 +114,10 @@ Además, bajo la asistencia y apoyo de un asistente virtual que, de forma humana
 | **H6**  | **Desarrollo**    | Definición de Entornos | Definir y establecer entornos de desarrollo, despliegue y control de calidad                                                             |
 | **H7**  | **Desarrollo**    | MVP                    | Elaboración base de un mínimo producto viable incluyendo los objetivos core                                                              |
 | **H8**  | **Desarrollo**    | Versión final          | Elaboración de una versión funcional final                                                                                               |
-| **H8**  | **Desarrollo**    | Versión refinada       | Elaboración de una versión funcional final revisada, probada y refinada                                                                  |
-| **H9**  | **Control**       | Monitoreo              | Elaboración de informes de control y monitorización del progreso, desempeño y resultados obtenidos durante las iteraciones de desarrollo |
-| **H9**  | **Cierre**        | Go Live                | Despliegue a producción de la versión final del producto                                                                                 |
-| **H10** | **Cierre**        | Defensa                | Presentación y defensa del trabajo realizado                                                                                             |
+| **H9**  | **Desarrollo**    | Versión refinada       | Elaboración de una versión funcional final revisada, probada y refinada                                                                  |
+| **H10**  | **Control**       | Monitoreo              | Elaboración de informes de control y monitorización del progreso, desempeño y resultados obtenidos durante las iteraciones de desarrollo |
+| **H11**  | **Cierre**        | Go Live                | Despliegue a producción de la versión final del producto                                                                                 |
+| **H12** | **Cierre**        | Defensa                | Presentación y defensa del trabajo realizado                                                                                             |
 
 ## Estructura de la Organización
 
