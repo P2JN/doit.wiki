@@ -1,8 +1,32 @@
 ## Version
 
-_06/03/22_ - V0.1
+_12/04/22_ - V0.3
 
-_25/03/22_ - V0.2
+## Índice
+
+- [Version](#version)
+- [Índice](#índice)
+- [Estándares de calidad](#estándares-de-calidad)
+- [Elementos de sujetos al plan de calidad](#elementos-de-sujetos-al-plan-de-calidad)
+- [Herramientas de medición](#herramientas-de-medición)
+  - [Github + Zenhub](#github--zenhub)
+  - [Clockify](#clockify)
+  - [Codacy](#codacy)
+  - [Google Forms](#google-forms)
+- [Métricas de calidad](#métricas-de-calidad)
+  - [Proyecto](#proyecto)
+  - [Sprint](#sprint)
+- [Reporte de calidad](#reporte-de-calidad)
+  - [cumplimentación de la plantilla](#cumplimentación-de-la-plantilla)
+    - [objetivo del sprint](#objetivo-del-sprint)
+    - [metricas](#metricas)
+    - [análisis](#análisis)
+    - [acciones correctivas](#acciones-correctivas)
+- [Procesos de revisión](#procesos-de-revisión)
+  - [Documentación](#documentación)
+  - [Procesos de desarrollo (Sprints)](#procesos-de-desarrollo-sprints)
+  - [Código](#código)
+  - [Servicios desplegados](#servicios-desplegados)
 
 ## Estándares de calidad
 
@@ -64,69 +88,47 @@ Se realizarán métricas en cuanto a fases del proyecto
 | Tendencia de la calidad del código   | code smells | Tendencia del nº de code smells total            | codacy            |
 | Calidad del código                   | code smells | nº de code smells por cada tipo                  | codacy            |
 | Bugs reportados por usuarios pilotos | nº reportes | Numero de bugs reportados por los usarios piloto | google form       |
+| Valoración cuantitativa del producto | pts 1-10    | Media de las valoraciones de los usuarios piloto | google form       |
 
-## Proceso de reporte
+## Reporte de calidad
 
 #TODO: redactar
 
-Review issue -> consultar fuentes de metricas -> cumplimentar una plantilla de reporte
+Los reportes de calidad corresponden con issues de sprint / iteration review.
 
-dividir el review issue en proyecto, iteración y sprint e indicar las métricas
+El flujo de cumplimentación del reporte cosiste en rellenar la plantilla de issue correspondiente al sprint review.
 
-análisis, discusión y proximas acciones
+### cumplimentación de la plantilla
 
-### plantilla
+#### objetivo del sprint
 
-#TODO: partes y como se cumplimentan
+1. se toman los objetivos del sprint y se indica si han sido completados o no
 
-### metricas
+#### metricas
 
-1. plantilla de reporte
-2. calculos de tendencias / varianzas automatizadas (excell)
+1. consultar los proveedores de métricas automáticas
+2. rellenar las métricas recabadas en el sprint review
+3. calculos de tendencias / varianzas automatizadas (excell)
+4. introducir imagenes de tendencias
 
-### gráficas
+#### análisis
 
-#### sobre el sprint
+Tras la recolecta de métricas se realiza:
 
-1. bundown
-2. tendencia de calidad codacy
+1. Añadir un informe de interpretación y justificación de los resultados.
+2. Valorar la situación del proyecto e indicar posibles riesgos.
 
-#### sobre el proyecto
+#### acciones correctivas
 
-1. nota de calidad de código
-2. ... ?
+Tras el analisis de metricas se podran definir acciones correctivas a tomar:
 
-### análisis
+1. Identificar los motivos de riesgo
+2. Propuesta de acciones correctivas
+3. Decisión de la solución a aplicar.
+4. Revisión del estado de la acción tomada en el próximo reporte de calidad.
+5. Cierre o repetición del ciclo correctivo.
 
-Se deberá ...
-
-#TODO: simplificar
-
-Para auditar la calidad del proyecto tras cada iteración o por razones extraordinarias se seguirá el siguiente proceso:
-
-1. Se recopilaran los informes de clockify, codacy y github.
-2. Tras la recepción de la información necesaria para el cálculo de las métricas de calidad se desarrollar un informe donde se recojan junto una interpretación de las mismas.
-3. Este informe será analizado por los directores del proyecto los cuales deberán evaluar si la calidad del proyecto peligra o no, pudiendo llevarse a cabo un proceso de acciones correctivas.
-
-### acciones correctivas
-
-Se deberá ...
-#TODO: simplificar
-
-Cuando la calidad del proyecto se vea comprometida se llevará a cabo este proceso:
-
-1. Se revisarán los informes de calidad de auditorías anteriores para descubrir el origen de los diferentes problemas de calidad que se tengan. Si estos no resultan claros se podrá realizar una auditoría extraordinaria.
-2. Se realizará una reunión exponiendo las diferentes causas y soluciones.
-3. Se aplicará la solución de forma urgente para evitar un mayor descenso en la calidad del proyecto.
-4. Pasado un tiempo pertinente se realizará una nueva auditoría de la calidad.
-5. Para acabar se analizaron los informes de calidad pudiendo ocurrir dos alternativas:
-
-- Los informes muestran que el problema se ha solucionado y el proyecto vuelve a tener una buena calidad esperada
-- Los informes muestran que el problema persiste y por tanto se volverán a realizar acciones correctivas
-
-#TODO: mover a parte de plantilla:
-
-## Procesos de aseguramiento de la calidad
+## Procesos de revisión
 
 ### Documentación
 
@@ -137,7 +139,7 @@ Se llevara a cabo el siguiente proceso de análisis de la documentación:
 3. El revisor de la tarea revisara el documento asegurando de que el contenido es acorde a lo expresado en la tarea
 4. Tras la revisión podrán ocurrir dos cosas se cierra la tarea finalizando asi la review o se escriben comentarios solicitando comentarios en la documentación
 
-### Procesos de desarrollo(Iteraciones)
+### Procesos de desarrollo (Sprints)
 
 Se llevara a cabo el siguiente proceso de análisis del desarrollo:
 
@@ -159,3 +161,5 @@ Se llevara a cabo las siguientes medidas para asegurar la calidad de los servici
 - Revisión continua de los usuarios piloto en cada relase, pudiendo poner incidencias en github si fuera necesario
 - Testeo de las funcionalidades de la aplicación, a través de test ejecutados por la herramienta de integración continua de github
 - Revisión continua de los desarrolladores
+
+#TODO: partes y como se cumplimentan
