@@ -1,10 +1,10 @@
-## Version
+## Versión
 
-_12/04/22_ - V0.3
+_06/06/22_ - V0.4
 
 ## Índice
 
-- [Version](#version)
+- [Versión](#versión)
 - [Índice](#índice)
 - [Estándares de calidad](#estándares-de-calidad)
 - [Elementos de sujetos al plan de calidad](#elementos-de-sujetos-al-plan-de-calidad)
@@ -23,10 +23,10 @@ _12/04/22_ - V0.3
     - [análisis](#análisis)
     - [acciones correctivas](#acciones-correctivas)
 - [Procesos de revisión](#procesos-de-revisión)
-  - [Documentación](#documentación)
-  - [Procesos de desarrollo (Sprints)](#procesos-de-desarrollo-sprints)
-  - [Código](#código)
-  - [Servicios desplegados](#servicios-desplegados)
+  - [documentación](#documentación)
+  - [procesos de desarrollo (sprints)](#procesos-de-desarrollo-sprints)
+  - [código](#código)
+  - [servicios desplegados](#servicios-desplegados)
 
 ## Estándares de calidad
 
@@ -92,13 +92,13 @@ Se realizarán métricas en cuanto a fases del proyecto
 
 ## Reporte de calidad
 
-#TODO: redactar
-
 Los reportes de calidad corresponden con issues de sprint / iteration review.
 
 El flujo de cumplimentación del reporte cosiste en rellenar la plantilla de issue correspondiente al sprint review.
 
 ### cumplimentación de la plantilla
+
+La plantilla puede encontrarse [aqui](https://github.com/P2JN/doit/issues/new?assignees=&labels=review&template=review.md&title=Review+X)
 
 #### objetivo del sprint
 
@@ -130,7 +130,7 @@ Tras el analisis de metricas se podran definir acciones correctivas a tomar:
 
 ## Procesos de revisión
 
-### Documentación
+### documentación
 
 Se llevara a cabo el siguiente proceso de análisis de la documentación:
 
@@ -139,7 +139,7 @@ Se llevara a cabo el siguiente proceso de análisis de la documentación:
 3. El revisor de la tarea revisara el documento asegurando de que el contenido es acorde a lo expresado en la tarea
 4. Tras la revisión podrán ocurrir dos cosas se cierra la tarea finalizando asi la review o se escriben comentarios solicitando comentarios en la documentación
 
-### Procesos de desarrollo (Sprints)
+### procesos de desarrollo (sprints)
 
 Se llevara a cabo el siguiente proceso de análisis del desarrollo:
 
@@ -147,19 +147,17 @@ Se llevara a cabo el siguiente proceso de análisis del desarrollo:
 2. A través de los informes se realizaran los cálculos de las métricas de calidad mencionadas anteriormente.
 3. Se analizaran los informes y las métricas de calidad para comprobar si se siguen los estándares de calidad del proyecto.
 
-### Código
+### código
 
 Se llevara a cabo las siguientes medidas para asegurar la calidad del código:
 
 - Se revisaran semanalmente las métricas de calidad de código de codacy generando tareas para la solución de los code smeels importantes
 - Se realizara revisión por pares de las pull request donde la persona asignada como revisor deberá comprobar si el código cumple la calidad esperada pudiendo solicitar cambios en la misma
 
-### Servicios desplegados
+### servicios desplegados
 
 Se llevara a cabo las siguientes medidas para asegurar la calidad de los servicios desplegados:
 
 - Revisión continua de los usuarios piloto en cada relase, pudiendo poner incidencias en github si fuera necesario
 - Testeo de las funcionalidades de la aplicación, a través de test ejecutados por la herramienta de integración continua de github
 - Revisión continua de los desarrolladores
-
-#TODO: partes y como se cumplimentan
