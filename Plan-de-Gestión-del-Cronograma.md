@@ -1,6 +1,6 @@
 ## Versión
 
-_08/06/22_ - V0.1
+_09/06/22_ - V0.2
 
 ## Índice
 
@@ -11,7 +11,11 @@ _08/06/22_ - V0.1
   - [Github Milestones](#github-milestones)
   - [Github review issues](#github-review-issues)
   - [Google Calendar](#google-calendar)
-- [Procesos](#procesos)
+- [Gestión del Cronograma](#gestión-del-cronograma)
+  - [Milestones](#milestones)
+  - [Reuniones](#reuniones)
+    - [Internas](#internas)
+    - [Revisiones con el tutor](#revisiones-con-el-tutor)
 
 ## Introducción
 
@@ -37,8 +41,55 @@ En los issues de revisión se expondrán los cambios de planificación temporal,
 
 ### Google Calendar
 
-TODO
+Mantenemos un calendario en el que se gestionan las reuniones del equipo internas y con el tutor del proyeto. Además se incluyen fechas y tareas importantes cuando se considera neceario.
 
-## Procesos
+## Gestión del Cronograma
 
-TODO
+Principalmente, para la organización temporal del proyecto se tienen en cuenta dos tipos de procesos de gestión.
+
+### Milestones
+
+Previamente a la planificación, se establecieron fechas límite para el inicio y la planificación del proyecto:
+
+- [Inicio](https://github.com/P2JN/doit/milestone/1)
+- [Planificación](https://github.com/P2JN/doit/milestone/2)
+
+En el proceso de planificación se establecen cuatro milestones para el desarrollo:
+
+- [Diseño y Configuración](https://github.com/P2JN/doit/milestone/3)
+- [S1 - MVP](https://github.com/P2JN/doit/milestone/4)
+- [S2](https://github.com/P2JN/doit/milestone/5)
+- [S3](https://github.com/P2JN/doit/milestone/6)
+
+Tras el desarrollo, se establecen los plazos de cierre y entrega:
+
+- Entrega [Producto y Memoria](https://github.com/P2JN/doit/milestone/7)
+- Entrega [Presentación](https://github.com/P2JN/doit/milestone/8)
+
+Durante el desarrollo, en las reuniones de planificación de los sprints se toman ciertos objetivos, se estiman temporalmente y se asignan al sprint.
+
+Si en la reunión de revisión existen tareas que no han podido ser completadas, se discuten y se re-planifican para uno de los siguientes sprints.
+
+### Reuniones
+
+Las reuniones pueden consultarse en nuestro
+[Calendario](https://calendar.google.com/calendar/embed?src=d7mnp2lnvn0fqk7aah2gc3vk40%40group.calendar.google.com&ctz=Europe%2FMadrid)
+
+#### Internas
+
+Inicialmente, se establecen reuniones internas periódicas siguiendo la metodología SCRUM.
+
+- Sprint Planning: Primer día del sprint (Lunes)
+- Sprint Review: Penúltimo día del sprint (Sábado)
+- Sprint Retrospective: Último día del sprint (Domingo)
+
+Adicionalmente, tanto en la planificación como en el desarrollo y control de la ejecución se realizan reuniones de forma "diaria" (dailies).
+
+- Sprint Dailies: Flexibles, idealmente cada día
+
+#### Revisiones con el tutor
+
+Durante el inicio y planificación se han realizado reuniones de revisión / información con el tutor.
+
+- Al finalizar la planificación se programa una reunión de revisión formal con el tutor.
+- Durante el desarrollo se preeveen reuniones de revisión para cada sprint.
