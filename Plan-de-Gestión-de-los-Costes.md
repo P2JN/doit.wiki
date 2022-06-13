@@ -1,63 +1,134 @@
 ## Versión
 
-_11/06/22_ - V0.2 - Draft con comentarios
+_13/06/22_ - V0.3 - Draft con comentarios
 
 ## Índice
 
 - [Versión](#versión)
 - [Índice](#índice)
 - [Recursos](#recursos)
-- [Estimación Inicial](#estimación-inicial)
 - [Seguimiento](#seguimiento)
+  - [Proyecto](#proyecto)
+  - [Desarrollo](#desarrollo)
+  - [Herramientas](#herramientas)
+- [Umbrales objetivo](#umbrales-objetivo)
 - [Revision](#revision)
+- [Estimación Inicial](#estimación-inicial)
+  - [Proyecto](#proyecto-1)
+  - [Desarrollo](#desarrollo-1)
+  - [Seguimiento y Control](#seguimiento-y-control)
+  - [Cierre](#cierre)
 
 ## Recursos
 
 Para poder llevar a cabo un correcto seguimiento se identifican a continuación los elementos de nuestro proyecto que incurren en costes:
 
-| Recurso                     | Medición del coste                                     |
-| --------------------------- | ------------------------------------------------------ |
-| Humanos                     | Horas registradas en Clockify $\times$ salario (€/h)   |
-| Licencias                   | Coste integro del servicio                             |
-| Amortización de ordenadores | Calculo de las amortizaciones durante el desarrollo    |
-| Despliegue en la nube       | Meses de uso $\times$ Precio mensual                   |
-| Energía consumida           | Precio medio de la luz $\times$ consumo de los equipos |
-| Dominio web                 | Coste dominio azure                                    |
-| Campaña publicitaria        | Coste de la campaña de lanzamiento de la aplicación    |
-
-> Las unidades no se si tienen mucho sentido, al final todo debería ser euros (€) no?, también, son estas todas las cosas? son las mismas que teníamos en el principio no? quizá recursos humanos podríamos dividir horas de desarrollo y horas de planificación?
-
-## Estimación Inicial
-
-A continuación se lista una primera estimación de cada recurso a lo largo del proyecto:
-
-| Recurso                     | Coste del desarrollo(4 sprints=1 mes)                                                                                                                                                          | Total   |
-| --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
-| Humanos                     | 160 horas(1 mes) $\times$ 2 desarrolladores $\times$ 12(€/h)                                                                                                                                   | 3840 €  |
-| Licencias                   | 107.69 € (PyCharm) $+$ 0 €(Visual Studio Code) $+$ Google Docs(0€)                                                                                                                             | 107.69€ |
-| Amortización de ordenadores | Calculo de las amortizaciones durante el desarrollo                                                                                                                                            |         |
-| Despliegue en la nube       | 1(mes) $\times$ 81,84 €                                                                                                                                                                        | 81,84 € |
-| Energía consumida           | 0.2157(€/kWh coste energético medio actual) $\times$ 0,88 (kWh consumo portátil de media por hora) $\times$ 160 (horas de desarrollo)                                                          | 30.37€  |
-| Dominio web                 | 1 € (mensual aprox)                                                                                                                                                                            | 1€      |
-| Campaña publicitaria        | 5 (€ CPM) $\times$ 10k(Impresiones) $+$ 3 (€ CPM) $\times$ 10k(Impresiones) $+$ 5 (€ CPM) $\times$ 10k(Impresiones) $+$ 2 (€ CPM) $\times$ 10k(Impresiones) $+$ 1500(€ Evento de lanzamiento ) | 1650 €  |
+| Recurso                     | Medición del coste                                  |
+| --------------------------- | --------------------------------------------------- |
+| Salario Dirección           | Horas registradas × salario (16 €/h)                |
+| Salario Desarrollo          | Horas registradas × salario (12 €/h)                |
+| Licencias                   | Coste integro del servicio                          |
+| Amortización de ordenadores | Calculo de las amortizaciones durante el desarrollo |
+| Despliegue en la nube       | Meses de uso × Precio mensual                       |
+| Energía consumida           | Precio medio de la luz × consumo de los equipos     |
+| Dominio web                 | Coste dominio azure                                 |
+| Campaña publicitaria        | Coste de la campaña de lanzamiento de la aplicación |
 
 ## Seguimiento
 
-> No me queda muy claro esta sección, sobret odo la segunda parte, que objetivo? tenemos que intentar darle sentido a lo que haya aquí, que luego esos datos nos sean relevantes de algún modo.
+Se llevara a cabo un seguimiento de los costes a dos escalas sobre los recursos especificados en este plan:
 
-Se llevara a cabo un seguimiento de los costes a los largo de las diferentes fases del desarrollo, e inicialmente, sobre los recursos especificados en este plan.
+### Proyecto
 
-Con esto podremos asegurar que el proyecto no se desvié de los costes planificados, asegurando asi que se cumple la planificación inicial de costes.
+Se desglosarán los costes totales del proyecto en cada una de sus fases:
 
-Para conseguir este objetivo se hará uso de una hoja de excel que al introducir la información recopilada por las diferentes herramientas de seguimiento realizara automáticamente los cálculos pertinentes.
+- Inicio
+- Planificación
+- Desarrollo + Control y Seguimiento
+- Cierre
+
+Al finalizar cada fase se calculará la desviación de coste y se analizará para poder asegurar que el proyecto no se desvie de los costes planificados, asegurando asi que se cumple la planificación inicial de costes.
+
+### Desarrollo
+
+Se desglosarán los costes en los distintos sprints de desarrollo:
+
+- Diseño (2 semanas)
+- S1 - MVP (3 semanas)
+- S2 (2 semanas)
+- S3 (2 semanas)
+
+Al finalizar cada sprint se calculará la desviación de coste y se tomaran las acciones pertinentes para que el proyecto se mantenga en el rango de costes planificado.
+
+### Herramientas
+
+Para realizar dicho seguimiento se hará uso de excel, automatizando el procesamiento de la información recopilada por las diferentes herramientas de seguimiento y se realizarán automáticamente los cálculos pertinentes.
+
+## Umbrales objetivo
+
+A nivel de fases, se establecen umbrales porcentuales máximos:
+
+| Fase                  | Proyecto | Umbral       |
+| --------------------- | -------- | ------------ |
+| Inicio                | 2.5 %    | + **0.5 %**  |
+| Planificación         | 5 %      | + **2 %**    |
+| Desarrollo            | 76.3 %   | + **2 %**    |
+| Seguimiento y Control | 9.2 %    | + **2 %**    |
+| Cierre                | 7 %      | + **5 %**    |
+| Total                 | 100 %    | + **11.5 %** |
+
+Generando en total un margen de emergencia de:
+
+- **69 h**
+- **1056 €**
 
 ## Revision
 
-> Lo veo un poco vacío, como el documento en general, no queda claro que nos resulta relevante de los costes ni cuales son nuestros objetivos ni como vamos a medirlos exactamente, yo pondría info sobre las métricas que se medirán y también los objetivos / comparaciones que realizaremos sobre ellas
+Posteriormente realizaremos la fase de análisis y próximas acciones en las auditorías de calidad, pudiéndose aplicar acciones correctivas a consecuencia de los mismos.
 
-Como se especifica en el plan de gestión de la calidad, se llevaran a cabo auditorias de calidad al final de cada sprint y se recopilarán una serie de datos.
+Como se especifica en el plan de gestión de la calidad, se llevaran a cabo al final de cada sprint y se recopilarán una serie de datos que nos permitirán conocer el estado actual de los costes del proyecto.
 
-Entre dichos datos, se obtendrán diferentes métricas de calidad que nos permitirán conocer el estado actual de los costes del proyecto, pudiéndose aplicar acciones correctivas a consecuencia de los mismos.
-| Métrica | Descripción |
-|---------|-------------|
-|Presupuesto consumido| Calculo del presupuesto gastado desde el inicio del proyecto hasta el sprint actual|
+## Estimación Inicial
+
+A continuacion se desarrolla una primera estimacion sobre los costes del proyecto:
+
+### Proyecto
+
+A continuación se lista una primera estimación de cada recurso a lo largo del proyecto:
+
+| Recurso               | Costes del Proyecto                                                                     | Total          |
+| --------------------- | --------------------------------------------------------------------------------------- | -------------- |
+| Salario Dirección     | 140h × 16 (€/h)                                                                         | 2240 €         |
+| Salario Desarrollo    | 460h × 12 (€/h)                                                                         | 5520 €         |
+| Licencias             | PyCharm, 107.69 (€/Año)                                                                 | 107.69 €       |
+| Equipo                | 2 x (PC 1200€ + Monitor 200€ + Perifericos 100€)                                        | 3000 €         |
+| Despliegue en la nube | 1 (mes) × 81,84 (€/mes)                                                                 | 81,84 €        |
+| Energía consumida     | 0.2157 (€/kWh) × 0,88 (kWh) × 600 (h)                                                   | 113.89 €       |
+| Dominio web           | 1 (€/mes) × 3 meses de desarrollo y revisión                                            | 3 €            |
+| Publicidad            | 10k impresiones × (5€ CPM Instagram + 3€ CPM Twitter + 5€ CPM Tiktok + 2€ CPM Facebook) | 150 €          |
+| Lanzamiento           | Evento de lanzamiento (1500€)                                                           | 1500 €         |
+| **Total**             | - - -                                                                                   | **12716,42 €** |
+
+### Desarrollo
+
+Tomando los 6000 € (500h) destinados al desarrollo, se planifica que se gasten conforme a su duración:
+
+| Fase      | Duracion  | Horas estimadas | Coste stimado |
+| --------- | --------- | --------------- | ------------- |
+| Diseño    | 2 semanas | 100 h           | 1320 €        |
+| S1 - MVP  | 3 semanas | 190 h           | 2400 €        |
+| S2        | 2 semanas | 90 h            | 1200 €        |
+| S3        | 2 semanas | 80 h            | 1080 €        |
+| **Total** | 9 semanas | 460 h           | **5520 €**    |
+
+### Seguimiento y Control
+
+Tras las fases de inicio y planificación se realizarán tareas de seguimiento y control con el rol de dirección.
+
+Se estiman: 55h × 16 (€/h) = **8080 €**
+
+### Cierre
+
+Tras el desarrollo, el seguimiento y el control se deberá documentar el cierre y la memoria del proyecto, así como, preparar la presentación.
+
+Se estiman: 40h × 16 (€/h) = **640 €**
