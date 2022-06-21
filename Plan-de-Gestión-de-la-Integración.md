@@ -22,7 +22,16 @@ Dichas pipelines se encargarán de realizar tareas de **construcción**, **teste
 - **Azure**: Servicio de computación en la nube de microsoft donde desplegaremos nuestros entornos de producción y test del proyecto
 - **Codacy**: Herramienta de análisis de código que promueve las buenas practicas generándoles reportes sobre la calidad del proyecto.
 
-## Pipelines
+## Entornos
+
+| Nombre | Descripción | URL |
+|   ---  | ---         | --- |
+| local  | entorno local de desarrollo, desplegado manualmente   | localhost |
+| test   | entorno de pruebas, con la versión de la rama develop | test.x.y  |
+| prod   | entorno en producción, con la versión de la rama main | x.y       |
+
+
+## Workflows
 
 | Nombre         | Descripción                                         | Triggers                         |
 | -------------- | --------------------------------------------------- | -------------------------------- |
