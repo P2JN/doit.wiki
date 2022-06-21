@@ -125,7 +125,7 @@ Tomando los 6000 € (500h) destinados al desarrollo, se planifica que se gasten
 
 Tras las fases de inicio y planificación se realizarán tareas de seguimiento y control con el rol de dirección.
 
-Se estiman: 55h × 16 (€/h) = **8080 €**
+Se estiman: 55h × 16 (€/h) = **880 €**
 
 ### Cierre
 
