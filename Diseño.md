@@ -1,7 +1,13 @@
-## Recursos
+## Backlog de casos de uso
 
-- [Backlog](https://github.com/orgs/P2JN/projects/1/views/13)
-- [Modelo conceptual]()
-- [Modelo arquitectónico]()
-- [Modelo visual]()
-- [Modelo de Integración]()
+Puede consultarse en la siguiente vista del proyecto: [Backlog](https://github.com/orgs/P2JN/projects/1/views/13)
+
+
+## Modelo conceptual
+
+
+## Modelo arquitectónico
+
+## Modelo visual
+
+## Modelo de Integración
