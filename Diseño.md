@@ -25,7 +25,8 @@ Puede encontrarse en [figma](https://www.figma.com/file/b1ViArNrGfaJB8vugbbbYZ/D
 
 [figma](https://www.figma.com/file/b1ViArNrGfaJB8vugbbbYZ/Doit-team-library?node-id=422%3A927)
 
-![OP2](https://user-images.githubusercontent.com/47798577/177049327-67815ca5-15a9-4f95-a8f6-5c0601f1300f.png)
+![OP1 (1)](https://user-images.githubusercontent.com/47798577/177049340-36b36e90-61e1-425a-bb07-bd42160c39e6.png)
+
 
 ### OP2 social
 
