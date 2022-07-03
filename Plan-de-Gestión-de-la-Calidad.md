@@ -75,7 +75,7 @@ Se realizarán métricas en cuanto a fases del proyecto
 | ------------------------------- | --------------------- | ------------------------------------- | ----------------- |
 | Presupuesto Consumido           | %                     | Gastos totales / Presupuesto          | clockify + excel  |
 | Desviación temporal             | horas                 | horas planificadas - horas computadas | zenhub + clockify |
-| Completitud de la Documentación | capitulos completados | PHs planificados - PHs completados    | interna           |
+| Completitud de la Documentación | capitulos completados | total - total completados             | interna           |
 | Artefactos Completados          | artefactos            | nº artefactos - nº completados        | interna           |
 
 ### Sprint
