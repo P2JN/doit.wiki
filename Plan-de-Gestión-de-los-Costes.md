@@ -117,11 +117,13 @@ Tomando los 6000 € (500h) destinados al desarrollo, se planifica que se gasten
 
 | Fase      | Duracion  | Horas estimadas | Coste stimado |
 | --------- | --------- | --------------- | ------------- |
-| Diseño    | 2 semanas | 100 h           | 1320 €        |
-| S1 - MVP  | 3 semanas | 190 h           | 2400 €        |
+| Diseño    | 2 semanas + ext* | 100 h           | 1320 €        |
+| S1 - MVP  | 3 semanas + ext* | 190 h           | 2400 €        |
 | S2        | 2 semanas | 90 h            | 1200 €        |
 | S3        | 2 semanas | 80 h            | 1080 €        |
 | **Total** | 9 semanas | 460 h           | **5520 €**    |
+
+> ext* = tiempo externo dedicado al desarrollo base del backend y base de datos de la aplicación durante la fase de planificación para poder presentarlo como proyecto de otra asignatura (CBD)
 
 ### Seguimiento y Control
 
