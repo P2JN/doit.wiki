@@ -1,3 +1,5 @@
+> Nota: en el ámbito de los costes, se realizan estimaciones de salarios y precios de servicios a usar, sin embargo, este proyecto tiene un presupuesto/gasto real de 0€, el objetivo de este documento recae en la gestión temporal (principal recurso a gastar)
+
 ## Versión
 
 _13/06/22_ - V0.3 - Draft con comentarios
