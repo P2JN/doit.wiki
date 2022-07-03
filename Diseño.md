@@ -6,8 +6,14 @@ Puede consultarse en la siguiente vista del proyecto: [Backlog](https://github.c
 ## Modelo conceptual
 
 [draw.io](https://drive.google.com/file/d/1UW3pdAxXR9LkUQMYNfwTdaSfKm7TtaLz/view?usp=sharing)
+### App
+![doit-architecture-App drawio](https://user-images.githubusercontent.com/61872564/177054161-e4033d83-0c53-4d58-a588-fae3c9074679.png)
 
-PEGAR PNG
+### Backend
+![doit-architecture-Backend drawio](https://user-images.githubusercontent.com/61872564/177054086-0cc2e00f-a113-4e28-9c3b-078bafc70862.png)
+### Frontend
+![doit-architecture-FrontEnd drawio](https://user-images.githubusercontent.com/61872564/177054110-8abb3510-adaa-42b4-9063-1d881e41f043.png)
+
 
 ## Modelo arquitectónico
 
