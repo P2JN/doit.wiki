@@ -18,6 +18,8 @@ Presupuesto gastado: **5.13** %
 
 Coste estimado: **100** h
 
-Coste total: **40:46:09** h
+Coste total: **56:46:35** h
 
-Presupuesto gastado: 
+Presupuesto gastado: **9.43** %
+
+Desviación: **-43:13:25** h
