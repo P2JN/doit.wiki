@@ -43,5 +43,3 @@ Puede encontrarse en [figma](https://www.figma.com/file/b1ViArNrGfaJB8vugbbbYZ/D
 
 ![OP3](https://user-images.githubusercontent.com/47798577/177048817-24adb77d-5dfc-4deb-b381-d694cb6e0dec.png)
 
-
-## Modelo de Integración
