@@ -13,7 +13,6 @@
     - [Modelo conceptual](https://github.com/P2JN/doit/wiki/Dise%C3%B1o#modelo-conceptual)
     - [Modelo arquitectónico](https://github.com/P2JN/doit/wiki/Dise%C3%B1o#modelo-arquitect%C3%B3nico)
     - [Modelo visual](https://github.com/P2JN/doit/wiki/Dise%C3%B1o#modelo-visual)
-    - [Modelo de integración](https://github.com/P2JN/doit/wiki/Dise%C3%B1o#modelo-de-integraci%C3%B3n)
 - [Desarrollo y Control]()
     - [S1 - MVP]()
     - [S2]()
