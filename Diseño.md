@@ -11,7 +11,7 @@ Puede consultarse en la siguiente vista del proyecto: [Backlog](https://github.c
 
 [draw.io](https://drive.google.com/file/d/1cbDd7Ve0Kyjpo4pVxfvSPOjJczozmeia/view?usp=sharing)
 ### App
-![doit-architecture-App drawio](https://user-images.githubusercontent.com/61872564/177200802-c4cda359-0c48-4fbd-81d0-4ef9e16e2593.png)
+![doit-architecture-App drawio (1)](https://user-images.githubusercontent.com/61872564/177200934-b9d4f8e3-ef14-475a-b29e-ca934e2ceb63.png)
 ### Backend
 ![doit-architecture-Backend drawio](https://user-images.githubusercontent.com/61872564/177054086-0cc2e00f-a113-4e28-9c3b-078bafc70862.png)
 ### Frontend
