@@ -26,5 +26,5 @@
 - [Milestones](https://github.com/P2JN/doit/milestones?direction=asc&sort=due_date&state=open)
 - [Presupuesto](https://github.com/P2JN/doit/wiki/Plan-de-Gesti%C3%B3n-de-los-Costes#estimaci%C3%B3n-inicial)
 - [Calendario](https://calendar.google.com/calendar/embed?src=d7mnp2lnvn0fqk7aah2gc3vk40%40group.calendar.google.com&ctz=Europe%2FMadrid)
-
+- [Despliegue](https://github.com/P2JN/doit/wiki/Despliegue)
 
