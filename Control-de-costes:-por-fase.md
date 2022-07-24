@@ -29,8 +29,8 @@ Desviación: **-43:13:25** h
 
 Coste estimado: **190** h
 
-Coste total: **136:28:49** h
+Coste total: **137:39:35** h
 
-Presupuesto gastado: **26.40** %
+Presupuesto gastado: **26.50** %
 
-Desviación: **-53:31:11** h
+Desviación: **-52:21:25** h
