@@ -15,11 +15,14 @@ Desviación: **-61:09:51** h
 
 ### Control
 
-Coste estimado: **55** h
+Coste estimado: **15** h
 
 Coste total: **08:49:26** h
 
 Presupuesto gastado: **1.47** %
+
+Desviación: **-06:10:34** h
+
 
 ## S2
 
