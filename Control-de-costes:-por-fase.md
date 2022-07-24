@@ -2,9 +2,9 @@
 
 Coste estimado: (no estimado)
 
-Coste total: **15:37:32** h
+Coste total: **14:29:29** h
 
-Presupuesto gastado: **2.53** %
+Presupuesto gastado: **1.84** %
 
 ## Planificación
 
@@ -12,7 +12,7 @@ Coste estimado: (no estimado)
 
 Coste total: **31:51:06** h
 
-Presupuesto gastado: **5.13** %
+Presupuesto gastado: **6.04** %
 
 ## Diseño
 
@@ -20,6 +20,17 @@ Coste estimado: **100** h
 
 Coste total: **56:46:35** h
 
-Presupuesto gastado: **9.43** %
+Presupuesto gastado: **13.31** %
 
 Desviación: **-43:13:25** h
+
+
+## S1
+
+Coste estimado: **190** h
+
+Coste total: **136:28:49** h
+
+Presupuesto gastado: **26.40** %
+
+Desviación: **-53:31:11** h
