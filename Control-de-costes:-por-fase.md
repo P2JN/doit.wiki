@@ -25,7 +25,7 @@ Presupuesto gastado: **13.31** %
 Desviación: **-43:13:25** h
 
 
-## S1
+## Desarrollo
 
 Coste estimado: **190** h
 
