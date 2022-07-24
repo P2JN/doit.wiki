@@ -6,7 +6,7 @@ Coste estimado: **190** h
 
 Coste total: **128:50:09** h
 
-Presupuesto gastado: **21.45** %
+Presupuesto gastado: **21.47** %
 
 Desviación: **-61:09:51** h
 
@@ -16,7 +16,7 @@ Coste estimado: **55** h
 
 Coste total: **08:49:26** h
 
-Presupuesto gastado: **1.45** %
+Presupuesto gastado: **1.47** %
 
 ## S2
 
