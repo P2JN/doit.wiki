@@ -1,12 +1,5 @@
 ## S1
-
-Coste estimado: **190** h
-
-Coste total: **128:50:09** h
-
-Presupuesto gastado: **21.45** %
-
-Desviación: **-61:09:51** h
+Consultese la revisión del sprint 1 aquí: [Review S1](https://github.com/P2JN/doit/issues/97)
 
 ## S2
 
