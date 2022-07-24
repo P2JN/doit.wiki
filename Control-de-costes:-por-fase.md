@@ -1,10 +1,12 @@
+> nota: los calculos se mantienen en la hoja de cálculo: [link](https://docs.google.com/spreadsheets/d/1cyElJffM4sx78WEbIoMl_HFGFOvduX55lYI-2EnaM2I/edit?usp=sharing) 
+
 ## Inicio
 
 Coste estimado: (no estimado)
 
 Coste total: **14:29:29** h
 
-Presupuesto gastado: **1.84** %
+Presupuesto gastado: **2.4** %
 
 ## Planificación
 
@@ -12,7 +14,7 @@ Coste estimado: (no estimado)
 
 Coste total: **31:51:06** h
 
-Presupuesto gastado: **6.04** %
+Presupuesto gastado: **5.31** %
 
 ## Diseño
 
@@ -31,7 +33,7 @@ Coste estimado: **190** h
 
 Coste total: **128:50:09** h
 
-Presupuesto gastado: **21.45** %
+Presupuesto gastado: **21.47** %
 
 Desviación: **-61:09:51** h
 
@@ -42,6 +44,6 @@ Coste estimado: **55** h
 
 Coste total: **08:49:26** h
 
-Presupuesto gastado: **1.45** %
+Presupuesto gastado: **1.47** %
 
 Desviación: **** h
