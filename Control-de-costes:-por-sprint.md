@@ -1,3 +1,6 @@
+> nota: los calculos se mantienen en la hoja de cálculo: [link](https://docs.google.com/spreadsheets/d/1cyElJffM4sx78WEbIoMl_HFGFOvduX55lYI-2EnaM2I/edit?usp=sharing) 
+
+
 ## S1
 
 ### Desarrollo
