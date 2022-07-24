@@ -29,7 +29,7 @@ Se utilizaran encuestas predefinidas para valorar distintos aspectos de la aplic
 
 La encuesta se basará en [esta plantilla](https://forms.gle/tWnhuSFvAPwXdYfK9)
 
-La lista de usuarios piloto se mantendrá [aquí](https://docs.google.com/document/d/1XICV7YBK7IJkadZgbR9ilHHde5dm-3F_la3ZVdRcSM4/edit#heading=h.1fbbpttgcha4)
+La lista de usuarios piloto se mantendrá abierta, se espera que crezca y se difunda exponencialmente.
 
 Las encuestas serán lanzadas al final de cada sprint.
 
