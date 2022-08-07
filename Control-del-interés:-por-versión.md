@@ -32,11 +32,28 @@ N* de usuarios antes: 0
 
 N* de usuarios esperados: 10
 
-N* de usuarios después: 10
+N* de usuarios después: 11
 
 ### Resultados
 
-TODO
+| Usabilidad | Estética | Rendimiento | Utilidad |
+| ---------- | -------- | ----------- | -------- |
+| 7,8        | 7        | 9,6         | 5,6      |
+
+### Bugs 
+Reportados 3
+- **404** al navegar a la raíz
+- **Network error** al trackear
+- **Inputs con valores negativos** al crear objectives
+
+### Sugerencias
+- paleta de colores más llamativa
+- aprovechar más el espacio de la zona de navegación
+- añadir botón de confirmación
+- usar metaforas visuales para algunos botones
+- añadir pistas para clarificar el uso de algunas zonas de la app
+- correcciones ortográficas
+- evitar idiomas mezclados
 
 ## v1.0.0
 
