@@ -1,14 +1,15 @@
 ## Fases del proyecto
 
-- [Inicio](https://github.com/P2JN/doit/wiki/Inicio)
-- [Planificación](https://github.com/P2JN/doit/wiki/Planificaci%C3%B3n)
+- Inicio
+  - [Constitución](https://github.com/P2JN/doit/wiki/Inicio)
+- Planificación
   - [Alcance](https://github.com/P2JN/doit/wiki/Plan-de-Gesti%C3%B3n-del-Alcance)
   - [Calidad](https://github.com/P2JN/doit/wiki/Plan-de-Gesti%C3%B3n-de-la-Calidad)
   - [Cronograma](https://github.com/P2JN/doit/wiki/Plan-de-Gesti%C3%B3n-del-Cronograma)
   - [Costes](https://github.com/P2JN/doit/wiki/Plan-de-Gesti%C3%B3n-de-los-Costes)
   - [Interesados](https://github.com/P2JN/doit/wiki/Plan-de-Gesti%C3%B3n-de-los-Interesados)
   - [Integración](https://github.com/P2JN/doit/wiki/Plan-de-Gesti%C3%B3n-de-la-Integraci%C3%B3n)
-- [Diseño](https://github.com/P2JN/doit/wiki/Dise%C3%B1o)
+- Diseño
     - [Backlog](https://github.com/orgs/P2JN/projects/1/views/13)
     - [Modelo conceptual](https://github.com/P2JN/doit/wiki/Dise%C3%B1o#modelo-conceptual)
     - [Modelo arquitectónico](https://github.com/P2JN/doit/wiki/Dise%C3%B1o#modelo-arquitect%C3%B3nico)
