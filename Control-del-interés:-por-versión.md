@@ -26,6 +26,7 @@ Podeis contarnos que os parece aquí:
 https://docs.google.com/forms/d/e/1FAIpQLSd_Bri_XlDAsEv4uzgWQiNOwB7sku05HNM_L3EvhXTpOhK2pg/viewform?usp=sf_link
 ```
 
+
 Fecha de lanzamiento de la encuesta
 
 N* de usuarios antes: 0
@@ -55,7 +56,44 @@ Reportados 3
 - correcciones ortográficas
 - evitar idiomas mezclados
 
-## v1.0.0
+## v1.1.0
+
+```
+Buenas, somos Pedro y José, 
+
+Nos gustaría contar con tu colaboración (ya seas un nuevo usuario o repitas en esta segunda iteración) para probar nuestro proyecto final de grado, esta titulado como DOIT y su idea principal es que seas capaz de crear objetivos, trackearlos, cumplirlos... todo ello mientras interactuas con otros usuarios de la aplicación.
+
+En esta segunda iteración, hemos extendido notablemente la funcionalidad, destacamos:
+
+- detalles de objetivos:
+    - ver los trackings del objetivo y borrar los tuyos
+    - ver la tabla de lideres (y participantes)
+    - ver las publicaciones relacionadas con el objetivo
+- vista de contenido de tus seguidores
+    - crear un post
+    - dar like a posts
+    - paginación (a partir de 10)
+- explore
+    - ver usuarios, posts y goals recomendados por distintos parámetros
+    - buscar usuarios, posts, goals ...
+- alertas
+    - recibir notificaciones en función de la actividad
+    - ver alertas en la vista de alertas a modo de historial
+    - ver el numero de alertas que no has visto en el botón de alertas
+- detalles de usuario
+    - ver posts de usuario
+    - ver registros del usuario
+    - ver seguidores y seguidos
+    - editar información de usuario
+
+NOTA: somos conscientes de un problema de rendimiento en la vista explore, es debido al servicio de despliegue, espere unos segundos si resulta que la pagina aparece en blanco
+
+La aplicación esta desplegada en:
+https://doit-app.azurewebsites.net/landing
+
+Podeis contarnos que os parece aquí:
+https://docs.google.com/forms/d/e/1FAIpQLSfeJtVI5wwfJgjmHtk20fw7R-jgHeMnOpLic917TkaRyYYv7g/viewform?usp=sf_link
+```
 
 Fecha de lanzamiento de la encuesta
 
