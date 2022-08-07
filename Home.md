@@ -24,12 +24,15 @@
     - Interés: [por versión](https://github.com/P2JN/doit/wiki/Control-del-inter%C3%A9s:-por-versi%C3%B3n)
 - [Cierre]()
 
-## Recursos
+## Atajos
 
-- [Workflow](https://github.com/P2JN/doit/wiki/Workflow)
 - [Objetivos](https://github.com/P2JN/doit/issues?q=is%3Aissue+label%3Aepic+)
 - [Milestones](https://github.com/P2JN/doit/milestones?direction=asc&sort=due_date&state=open)
 - [Presupuesto](https://github.com/P2JN/doit/wiki/Plan-de-Gesti%C3%B3n-de-los-Costes#estimaci%C3%B3n-inicial)
 - [Calendario](https://calendar.google.com/calendar/embed?src=d7mnp2lnvn0fqk7aah2gc3vk40%40group.calendar.google.com&ctz=Europe%2FMadrid)
+
+## Recursos
+
+- [Workflow](https://github.com/P2JN/doit/wiki/Workflow)
 - [Despliegue](https://github.com/P2JN/doit/wiki/Despliegue)
 
