@@ -36,5 +36,38 @@ En resumen:
 
 
 ## S2
+Consultese la revisión del sprint 2 aquí: [Review S2](https://github.com/P2JN/doit/issues/125)
 
+En resumen:
+
+### Planificado
+
+**Tareas planificadas**: 20
+
+**PH** estimados (puntos de historia): 85
+
+**Tareas añadidas**: 2
+
+**Tareas totales**: 22
+
+### Postpuesto
+
+**Tareas nuevas añadidas a otro sprint**: 1
+
+**Tareas postpuestas al siguiente sprint**: 3
+
+**PHs** postpuestos:  7
+
+### Completado
+
+**Tareas Completadas**: 19 / 22
+
+- **Desarrollo**: 16/19
+- **Documentación**: 3/3
+
+### Tiempo
+
+**PHs completados**: 78
+
+**Tiempo real dedicado**: ~89h
 ## S3
