@@ -13,10 +13,14 @@
     - [Modelo conceptual](https://github.com/P2JN/doit/wiki/Dise%C3%B1o#modelo-conceptual)
     - [Modelo arquitectónico](https://github.com/P2JN/doit/wiki/Dise%C3%B1o#modelo-arquitect%C3%B3nico)
     - [Modelo visual](https://github.com/P2JN/doit/wiki/Dise%C3%B1o#modelo-visual)
-- [Desarrollo y Control]()
-    - [S1 - MVP]()
-    - [S2]()
-    - [S3]()
+- Desarrollo
+    - S1 - MVP: [planning](https://github.com/P2JN/doit/issues/60) | [review](https://github.com/P2JN/doit/issues/97)
+    - S2: [planning](https://github.com/P2JN/doit/issues/102) | [review](https://github.com/P2JN/doit/issues/125)
+    - S3: [planning]() | [review]()
+- Control
+    - Calidad: [por sprint]()
+    - Costes: [por fase](https://github.com/P2JN/doit/wiki/Control-de-costes:-por-fase) | [por sprint](https://github.com/P2JN/doit/wiki/Control-de-costes:-por-sprint)
+    - Interés: [por versión](https://github.com/P2JN/doit/wiki/Control-del-inter%C3%A9s:-por-versi%C3%B3n)
 - [Cierre]()
 
 ## Recursos
