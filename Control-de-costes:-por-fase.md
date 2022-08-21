@@ -20,11 +20,11 @@ Presupuesto gastado: **5,50** %
 
 Coste estimado: **100** h
 
-Coste total: **56:46:35** h
+Coste total: **57:05:45** h
 
-Presupuesto gastado: **13.31** %
+Presupuesto gastado: **9,52** %
 
-Desviación: **-43:13:25** h
+Desviación: **-57:05:45** h
 
 
 ## Desarrollo
