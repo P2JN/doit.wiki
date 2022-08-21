@@ -12,9 +12,9 @@ Presupuesto gastado: **2.4** %
 
 Coste estimado: (no estimado)
 
-Coste total: **31:51:06** h
+Coste total: **32:59:09** h
 
-Presupuesto gastado: **5.31** %
+Presupuesto gastado: **5,50** %
 
 ## Diseño
 
