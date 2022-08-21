@@ -1,4 +1,4 @@
-## S1
+## Sprnt 1 (S1)
 Consultese la revisión del sprint 1 aquí: [Review S1](https://github.com/P2JN/doit/issues/97)
 
 En resumen:
@@ -35,7 +35,7 @@ En resumen:
 **Tiempo real dedicado**: ~137h
 
 
-## S2
+## Sprint 2 (S2)
 Consultese la revisión del sprint 2 aquí: [Review S2](https://github.com/P2JN/doit/issues/125)
 
 En resumen:
@@ -70,4 +70,5 @@ En resumen:
 **PHs completados**: 78
 
 **Tiempo real dedicado**: ~89h
-## S3
+
+## Sprint 3 (S3)
