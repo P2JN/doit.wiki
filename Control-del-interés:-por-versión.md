@@ -58,6 +58,7 @@ Reportados 3
 
 ## v1.1.0
 
+Mensaje de distribución:
 ```
 Buenas, somos Pedro y José, 
 
@@ -95,21 +96,64 @@ Podeis contarnos que os parece aquí:
 https://docs.google.com/forms/d/e/1FAIpQLSfeJtVI5wwfJgjmHtk20fw7R-jgHeMnOpLic917TkaRyYYv7g/viewform?usp=sf_link
 ```
 
-Fecha de lanzamiento de la encuesta
+Fecha de lanzamiento de la encuesta: 08/08/22
 
-N* de usuarios antes:
+N* de usuarios antes: 11
 
-N* de usuarios después: 
+N* de usuarios esperados: 20
 
-### Resultados
-
-
-## v1.0.0
-
-Fecha de lanzamiento de la encuesta
-
-N* de usuarios antes:
-
-N* de usuarios después: 
+N* de usuarios después: 17
 
 ### Resultados
+
+| Usabilidad | Estética | Rendimiento | Utilidad |
+| ---------- | -------- | ----------- | -------- |
+| 8          | 8        | 8           | 8,75     |
+
+### Bugs 
+Reportados 8
+- **404** al navegar a la raíz
+- **Network error** al trackear
+- **Inputs con valores negativos** al crear objectives
+- **Notificaciones duplicadas**
+- **Notificaciones superpuestas**
+- ...
+
+> Consultense los bugs en la milestone del S3 para más detalles
+
+
+
+## v1.2.0
+
+Mensaje de distribución:
+```
+Buenas, somos Pedro y José, 
+
+Nos gustaría contar con tu colaboración (ya seas un nuevo usuario o repitas en esta tercera iteración) para probar nuestro proyecto final de grado, esta titulado como Doit y su idea principal es que seas capaz de crear objetivos, trackearlos, cumplirlos... todo ello mientras interactuas con otros usuarios de la aplicación.
+
+En esta tercera iteración, hemos extendido la funcionalidad y mejorado la experiencia de usuario, destacamos:
+
+- detalles de objetivos:
+    - tabla semanal de tus estadisticas en el objetivo
+- vista de contenido de tus seguidores
+    - mejoras en la versión movil
+- asistente
+    - añadido a todas las vistas
+    - te ayudará a entender la app y te dará información útil
+- estadisticas y logros personales
+    - en la vista de estadisticas de tu perfil o otros perfiles
+- alertas
+    - mejoras al visualizar multiples notificaiones
+    - mejoras en la gestión de errores
+- generalmente: fluidez y robustez de las funcionalidades
+
+NOTA: ten en cuenta que en esta versión volvemos a partir de 0, registrate como si fueras un nuevo usuario
+
+La aplicación esta desplegada en:
+https://doit-app.azurewebsites.net/landing
+
+Podeis contarnos que os parece aquí:
+https://docs.google.com/forms/d/e/1FAIpQLSdrFpEe7ctevTzM06bh5_bvrTwVdxHw1wH_27B-i3ob5sl5cg/viewform?usp=sf_link
+```
+
+Fecha de lanzamiento de la encuesta: 21/08/22
