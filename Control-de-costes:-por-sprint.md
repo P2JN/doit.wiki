@@ -45,4 +45,26 @@ Coste total: **08:58:27** h
 Presupuesto gastado: **1,50** %
 
 Desviación: **-06:01:33** h
+
+
 ## S3
+
+### Desarrollo
+
+Coste estimado: **80** h
+
+Coste total: **90:07:07.000** h
+
+Presupuesto gastado: **15,02** %
+
+Desviación: **+10:07:07** h
+
+### Control
+
+Coste estimado: **15** h
+
+Coste total: **6:39:26** h
+
+Presupuesto gastado: **1,11** %
+
+Desviación: **-15:20:34** h
