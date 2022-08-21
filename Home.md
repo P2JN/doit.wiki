@@ -17,7 +17,7 @@
 - Desarrollo
     - S1 - MVP: [planning](https://github.com/P2JN/doit/issues/60) | [review](https://github.com/P2JN/doit/issues/97)
     - S2: [planning](https://github.com/P2JN/doit/issues/102) | [review](https://github.com/P2JN/doit/issues/125)
-    - S3: [planning]() | [review]()
+    - S3: [planning](https://github.com/P2JN/doit/issues/129) | [review](https://github.com/P2JN/doit/issues/170)
 - Control
     - Calidad: [por sprint]()
     - Costes: [por fase](https://github.com/P2JN/doit/wiki/Control-de-costes:-por-fase) | [por sprint](https://github.com/P2JN/doit/wiki/Control-de-costes:-por-sprint)
