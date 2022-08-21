@@ -29,13 +29,13 @@ Desviación: **-57:05:45** h
 
 ## Desarrollo
 
-Coste estimado: **190** h
+Coste estimado: **360** h
 
-Coste total: **128:50:09** h
+Coste total: **307:59:10** h
 
-Presupuesto gastado: **21.47** %
+Presupuesto gastado: **51,33** %
 
-Desviación: **-61:09:51** h
+Desviación: **-52:00:50** h
 
 
 ## Control
