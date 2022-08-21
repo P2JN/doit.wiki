@@ -47,3 +47,14 @@ Coste total: **24:27:19** h
 Presupuesto gastado: **4,08** %
 
 Desviación: **17:32:41** h
+
+
+## Cierre
+
+Coste estimado: **40** h
+
+Coste total: **** h
+
+Presupuesto gastado: **** %
+
+Desviación: **** h
