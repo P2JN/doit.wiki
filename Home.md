@@ -19,7 +19,7 @@
     - S2: [planning](https://github.com/P2JN/doit/issues/102) | [review](https://github.com/P2JN/doit/issues/125)
     - S3: [planning](https://github.com/P2JN/doit/issues/129) | [review](https://github.com/P2JN/doit/issues/170)
 - Control
-    - Calidad: [por sprint]()
+    - Calidad: [por sprint](https://github.com/P2JN/doit/wiki/Control-de-calidad:-por-sprint)
     - Costes: [por fase](https://github.com/P2JN/doit/wiki/Control-de-costes:-por-fase) | [por sprint](https://github.com/P2JN/doit/wiki/Control-de-costes:-por-sprint)
     - Interés: [por versión](https://github.com/P2JN/doit/wiki/Control-del-inter%C3%A9s:-por-versi%C3%B3n)
 - [Cierre]()
