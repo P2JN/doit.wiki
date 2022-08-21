@@ -61,7 +61,7 @@ Desviación: **+10:07:07** h
 
 ### Control
 
-Coste estimado: **15** h
+Coste estimado: **22** h
 
 Coste total: **6:39:26** h
 
