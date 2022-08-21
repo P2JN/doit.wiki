@@ -72,3 +72,30 @@ En resumen:
 **Tiempo real dedicado**: ~89h
 
 ## Sprint 3 (S3)
+
+Consultese la revisión del sprint 3 aquí: [Review S3](https://github.com/P2JN/doit/issues/170)
+
+En resumen:
+
+### Planificado
+
+**Tareas planificadas**: 22
+
+**PH** estimados (puntos de historia): 94
+
+**Tareas añadidas**: 6
+
+**Tareas totales**: 28
+
+### Completado
+
+**Tareas Completadas**: 23 / 28
+
+- **Desarrollo**: 21/26
+- **Documentación**: 2/2
+
+### Tiempo
+
+**PHs completados**: 62
+
+**Tiempo real dedicado**: ~90h
