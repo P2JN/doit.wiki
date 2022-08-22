@@ -10,6 +10,8 @@ Puede consultarse en la siguiente vista del proyecto: [Backlog](https://github.c
 ## Modelo modular
 
 Este modelo trata de explicar la modularidad funcional dentro del conjunto de soluciones técnicas que conforman el proyecto.
+[draw.io](https://drive.google.com/file/d/1UW3pdAxXR9LkUQMYNfwTdaSfKm7TtaLz/view?usp=sharing)
+![doit-architecture-Modular drawio](https://user-images.githubusercontent.com/61872564/185985684-fdad7a68-c2b3-49a9-acc7-628682300ac2.png)
 
 ## Modelo arquitectónico
 
@@ -20,7 +22,12 @@ Este modelo trata de explicar la modularidad funcional dentro del conjunto de so
 ### Backend
 
 #### Intro 
-...
+La arquitectura del backend se fundamenta en una aplicación django que es un framework de alto nivel de python que ofrece un desarrollo rápido, seguro y escalable de una aplicación.Esta aplicación hace uso de dos tipos de base de datos mongoDB y postgres a continuación se detalla como se han integrado cada una de ellas:
+##### Mongo
+Mongo es una base de datos noSQL, documental y de código abierto. Para la integración de mongoDB con django se ha decido usar una librería python llamada mongoengine esta librería mediante el uso de otra librería llamada pymongo que adapta el orm de django para usar mongoDB y trabajar con documentos. 
+##### Postgres
+Postgres es una bases de datos relacional orientado a objetos y de código abierto. Para la integracion de postgres hemos hecho uso de la librería psycopg2 que conecta el ORM de django con postgres
+
 
 #### Modelo
 ![doit-architecture-Backend drawio](https://user-images.githubusercontent.com/61872564/177054086-0cc2e00f-a113-4e28-9c3b-078bafc70862.png)
