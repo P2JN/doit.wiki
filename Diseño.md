@@ -39,13 +39,6 @@ Este modelo trata de explicar la modularidad funcional dentro del conjunto de so
 #### Modelo
 ![doit-architecture-FrontEnd drawio](https://user-images.githubusercontent.com/61872564/177054110-8abb3510-adaa-42b4-9063-1d881e41f043.png)
 
-### Backend
-#### Intro 
-...
-
-#### Modelo
-![doit-architecture-Backend drawio](https://user-images.githubusercontent.com/61872564/177054086-0cc2e00f-a113-4e28-9c3b-078bafc70862.png)
-
 #### Subsistemas
 ...
 
