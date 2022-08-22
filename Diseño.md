@@ -7,16 +7,50 @@ Puede consultarse en la siguiente vista del proyecto: [Backlog](https://github.c
 [draw.io](https://drive.google.com/file/d/1UW3pdAxXR9LkUQMYNfwTdaSfKm7TtaLz/view?usp=sharing)
 ![doit drawio](https://user-images.githubusercontent.com/61872564/177054258-c6e17f1c-8877-4294-9ecf-05132fe065d2.png)
 
+## Modelo modular
+
+Este modelo trata de explicar la modularidad funcional dentro del conjunto de soluciones técnicas que conforman el proyecto.
+
 ## Modelo arquitectónico
 
 [draw.io](https://drive.google.com/file/d/1cbDd7Ve0Kyjpo4pVxfvSPOjJczozmeia/view?usp=sharing)
 ### App
 ![doit-architecture-App drawio (2)](https://user-images.githubusercontent.com/61872564/177201018-ddecfbcf-1757-4691-9f5e-5c4a9bf8a554.png)
+
 ### Backend
+
+#### Intro 
+...
+
+#### Modelo
 ![doit-architecture-Backend drawio](https://user-images.githubusercontent.com/61872564/177054086-0cc2e00f-a113-4e28-9c3b-078bafc70862.png)
+
+#### Subsistemas
+...
+
+#### Problemas, decisiones y soluciones
+...
+
 ### Frontend
+
+#### Intro 
+...
+
+#### Modelo
 ![doit-architecture-FrontEnd drawio](https://user-images.githubusercontent.com/61872564/177054110-8abb3510-adaa-42b4-9063-1d881e41f043.png)
 
+### Backend
+#### Intro 
+...
+
+#### Modelo
+![doit-architecture-Backend drawio](https://user-images.githubusercontent.com/61872564/177054086-0cc2e00f-a113-4e28-9c3b-078bafc70862.png)
+
+#### Subsistemas
+...
+
+#### Problemas, decisiones y soluciones
+...
 
 ## Modelo visual
 
