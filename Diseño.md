@@ -70,16 +70,59 @@ Para la integración de Postgresql hemos hecho uso de la librería psycopg2 que 
 ### Frontend
 
 #### Intro 
-...
+El _frontend_ de la aplicación se basa en una SPA ( _Single Page Application_ ) implementada mediante _react_, una ampliamente conocida libería para desarrollar _UIs_ dinámicas muy interactivas. 
+
+Además todo el código será escrito en _typescript_ fomentando así una base de código más limpia, fiable, mantenible y legible mediante la definición y uso de tipos.
+
+Para la arquitectura de la app se hace y hará uso de muchos modulos, liberías y componentes que facilitan una estructura modular basada en las guías del diseño atómico, la separación de responsabilidades y el principio _DRY_ ( _Do not Repeat Yourself_ )
+
+Se trata así de hacer que los componentes de interfaz solo hagan uso de la lógica externa implementada en los citados servicios o configuraciones, consiguiendo una separación de responabilidades entre la gestión lógica de los datos y la visualización de los mismos.
+
+> La arquitectura y los subsistemas son detallados a continuación
 
 #### Modelo
 ![doit-architecture-FrontEnd drawio](https://user-images.githubusercontent.com/61872564/177054110-8abb3510-adaa-42b4-9063-1d881e41f043.png)
 
 #### Subsistemas
+
+La estructura básica de desarrollo parte de:
+- Carpeta de componentes siguiendo el [_Atomic Design_](https://bradfrost.com/blog/post/atomic-web-design/):
+    - Atomos
+    - Moléculas
+    - Organismos
+    - _Templates_
+- Carpeta anexa para las principales Páginas de la app
+- Carpeta anexa para el _layout_ base de la app
+- Carpetas anexas para diferentes servicios o configuraciones de las que hará uso la interfaz de usuario
+    - `services`:Servicios de obtención de datos mediante llamadas a la API de Django
+    - `utils`: Herramientas y funciones útiles y reutilizables en cualquier parte de la app
+    - `types`: Tipos de datos (typescript), definidos para facilitar el uso de dichos datos y para preever errores
+    - `routes`: Configuraciones de enrutado, de forma que el enrutado dinámico de la app pueda ser usado de forma directa
+    - `style`: Configuraciones de estilos y liberías de componentes, para establecer un sistema de diseño y un tema base que se aplica a toda la interfaz
+    - `auth`: Configuración y servicios de autenticación, manteniendo y ofreciendo la sesión del usuario además de la posibilidad de acceso y registro en la app
+    - `store`: Configuración y servicios de almacenamiento de variables de estado que son usadas en distintas partes de la app
+- Componentes internos de gestión:
+    - `errorHandler`: Gestor de errores mediante interceptores de peticiones http
+    - `notificationProvider`: Proveedor de notificaciones, hace uso de interceptores y almacenamiento de variables de estado 
+
+##### Enrutado dinámico
+
+- Modulo usado: _React Router v6_
+- Documentación: _docs_
+- Carpeta: `frontend/src/routes`
+
+La base de la arquitectura de la app se basa en el enrutado dinámico proporcionado por _React Router v6_.
+
+Con este módulo, se ha gestionado el enrutado de los recursos que la app ofrece, de forma que el usuario puede navegar por la aplicación, volver atrás, copiar URLs y volver a acceder a ellas a posteriori, hacer uso directo de la propia barra de navegación para acceder a ciertos recursos ...
+
+Para llevar acabo este proceso se ha creado un archivo principal que gestiona las principales _routes_ de la app, correspondiendo principalmente a paginas
+
 ...
 
 #### Problemas, decisiones y soluciones
 ...
+
+
 
 ## Modelo visual
 
