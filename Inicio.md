@@ -10,6 +10,7 @@ _27/02/22_ - v0.3 (Definición de hitos, costes y entregables)
 
 ## Índice
 
+- [Acta de constitución](#acta-de-constitución)
   - [Version](#version)
   - [Índice](#índice)
   - [Propósito](#propósito)
@@ -20,12 +21,13 @@ _27/02/22_ - v0.3 (Definición de hitos, costes y entregables)
     - [Adicionales](#adicionales)
   - [Límites Iniciales](#límites-iniciales)
   - [Riesgos Iniciales](#riesgos-iniciales)
-  - [Costes Iniciales Previstos](#costes-iniciales-previstos)
+  - [Costes Equivalentes Previstos](#costes-equivalentes-previstos)
   - [Entregables](#entregables)
   - [Hitos del proyecto](#hitos-del-proyecto)
   - [Estructura de la Organización](#estructura-de-la-organización)
     - [Dirección y organización](#dirección-y-organización)
     - [Equipo de desarrollo](#equipo-de-desarrollo)
+    - [Reparto de responsabilidades](#reparto-de-responsabilidades)
   - [Firmas](#firmas)
 
 ## Propósito
@@ -115,8 +117,8 @@ Además, bajo la asistencia y apoyo de un asistente virtual que, de forma humana
 | **H7**  | **Desarrollo**    | MVP                    | Elaboración base de un mínimo producto viable incluyendo los objetivos core                                                              |
 | **H8**  | **Desarrollo**    | Versión final          | Elaboración de una versión funcional final                                                                                               |
 | **H9**  | **Desarrollo**    | Versión refinada       | Elaboración de una versión funcional final revisada, probada y refinada                                                                  |
-| **H10**  | **Control**       | Monitoreo              | Elaboración de informes de control y monitorización del progreso, desempeño y resultados obtenidos durante las iteraciones de desarrollo |
-| **H11**  | **Cierre**        | Go Live                | Despliegue a producción de la versión final del producto                                                                                 |
+| **H10** | **Control**       | Monitoreo              | Elaboración de informes de control y monitorización del progreso, desempeño y resultados obtenidos durante las iteraciones de desarrollo |
+| **H11** | **Cierre**        | Go Live                | Despliegue a producción de la versión final del producto                                                                                 |
 | **H12** | **Cierre**        | Defensa                | Presentación y defensa del trabajo realizado                                                                                             |
 
 ## Estructura de la Organización
@@ -138,6 +140,42 @@ El desarrollo del proyecto se repartirá entre ambos miembros como desarrollador
 
 - Director de frontend: Jose Montiel Nieves.
 - Director de backend: Pedro Alonso Pontiga.
+
+### Reparto de responsabilidades
+
+Ambos integrantes (Pedro y Jose) toman la responsabilidad de:
+
+- La gestión, planificación, dirección, colaboración y coordinación del proyecto.
+- Definición inicial de la arquitectura general de la app
+- Configuración e implementación de la estructura y gestión de bases de datos del proyecto.
+- Implementación inicial de la base funcional y configuración del backend del proyecto (Django + MongoDB), incluyendo la funcionalidad base de los modulos principales iniciales (Objetivos y Social).
+- Dockerización del proyecto.
+
+A partir del sprint 1 toman:
+
+Pedro:
+
+- Dirección del backend del proyecto.
+- Implementación de módulos restantes (Stats, Assistant, Media).
+- Implementación del subsistema de notificaciones
+- Configuración del backend
+- Facilitar información sobre los endpoints implementados para que puedan ser consumidos en el frontend.
+
+Jose:
+
+- Dirección unilateral e independiente del frontend del proyecto.
+- Soporte, consulta y comunicación de necesidades en el backend del proyecto.
+- Ajustes menores de servicios consumidos por el frontend en el backend del proyecto.
+- Gestión de la integración y despliegue continuos para el proyecto.
+
+Ambos:
+
+- Toma de decisiones
+- Control y seguimiento del progreso del proyecto.
+- Gestión de la calidad del proyecto.
+- Documentación
+
+> Nota: En la documentación, cada director toma especial relevancia en las principales tareas y responsabilidades que le corresponden.
 
 ## Firmas
 

@@ -3,11 +3,12 @@
 Esta _wiki_ pretende autocontener toda la información relevante sobre el proyecto software bajo el cual se desarrolla la app _Doit_.
 
 ### Metodología
-La **planificación** del proyecto se basa en las guías de gestión de proyectos definidas en el PMBOK v6 y por tanto se basa en la distrubición del mismo en diferentes fases sucesivas e interelacionadas. 
+
+La **planificación** del proyecto se basa en las guías de gestión de proyectos definidas en el PMBOK v6 y por tanto se basa en la distrubición del mismo en diferentes fases sucesivas e interelacionadas.
 
 El **desarrollo** del proyecto se lleva acabo siguiendo el flujo iterativo y de reuniones definido en SCRUM y por tanto se obtienen documentos sobre las reuniones de planificación y revisión principalmente.
 
-> La documentación y las reuniones de revisión unifica procesos de la fase de control del PMBOK, así como, los mismos procesos de revisión y retrospectiva de SCRUM, promoviendo agilidad y unificación. 
+> La documentación y las reuniones de revisión unifica procesos de la fase de control del PMBOK, así como, los mismos procesos de revisión y retrospectiva de SCRUM, promoviendo agilidad y unificación.
 
 ## Fases del proyecto
 
@@ -39,7 +40,6 @@ El **desarrollo** del proyecto se lleva acabo siguiendo el flujo iterativo y de 
 - [Cierre]()
 
 > El anterior índice no pretende detallar el contenido de los documentos, acceda a los enlaces para poder visualizar indices concretos de contenido de cada página.
-
 
 ### Instalación, despliegue y contribución
 
