@@ -57,7 +57,7 @@ Es una librería que sirve de auxiliar al ORM de Django. Ofrece un mapeado entre
 
 Además, MongoEngine posee una extensión que permite trabajar con el Django haciendo que se puedan seguir usando operaciones que facilitan el desarrollo web como son los queryset.
 
-En nuestra aplicación, mediante PyMongo, MongoEngine sirve de intermediario para facilitar la  comunicación con MongoDB y se encarga de traducir los documentos de la bd para que Django, mediante su ORM, pueda tratarlos como objetos python.
+En nuestra aplicación, mediante PyMongo, MongoEngine sirve de intermediario para facilitar la comunicación con MongoDB y se encarga de traducir los documentos de la bd para que Django, mediante su ORM, pueda tratarlos como objetos python.
 
 ###### PyMongo
 
@@ -95,17 +95,15 @@ Consiguiendo con esta estructura una mayor simplicidad y division de responsabil
 
 La estructura del backend parte de la division de responsabilidades y el desarrollo de funcionalidades independientes de manera modular, por lo tanto se ha llevado a cabo un modulo para cada funcionalidad necesaria en el backend donde se han definido los siguientes elementos:
 
-- Models: Donde se almacenaran los modelos de los documentos relacionados con el modulo
-- Serializers: Donde se describirá como se deserializara y serializara los objetos python a json.
-- Tests: Donde se almacenaran los test relacionados con el modulo principalmente los test de las views
-- Views: Donde se almacenara el código de los controladores RESTfull relacionados con el modulo sobre todo operaciones CRUD sobre modelos definidos en el archivo models y endpoints personalizados de estos modelos
-Ademas se prevén de paquetes python auxiliares al desarrollo:
-- Utils: donde se generará un archivo .py por utilidad requerida. En cada archivo de utilidad se generan funciones ampliamente usadas por los módulos para fomentar la reutilización de código.
-- Auth: donde se generan utilidades necesarias para la autentificación en la aplicación.
+- Models
+- Serializers
+- Tests
+- Views
 
-##### ModelViewSet
+Ademas se preveen de paquetes python auxiliares al desarrollo:
 
-En el desarrollo de las apis de los diferentes modelos se utilizara la librería de Django restframework que ofrece una utilidad llamada model viewSet que implementa de manera sencilla y en pocas lineas operaciones CRUD del modelo que se necesite. Ademas ofrece la posibilidad de implementar procesos adicionales personalizados, permitiendo asi alterar/añadir operaciones extras.
+- Utils: donde se generará un archivo .py por utilidad requerida. En cada archivo de utilidad se generán funciones ampliamente usadas por los modulos para fomentar la reutilizacion de codigo.
+- Auth: donde se generan utilidades necesarias para la autentificacion en la aplicación.
 
 ##### Autentificación
 
@@ -209,12 +207,33 @@ Internamente y mediante el uso de librerías se obtienen componentes funcionales
 
 ##### Páginas
 
-...
+- carpeta: `frontend/src/pages`
+
+Siguiendo con el trabajo realizado en la carpeta de componentes, se mantine de forma anexa el conjunto de páginas que conforman la aplicación.
+
+Esta estructura finaliza el seguimiento de las guías de diseño [_Atomic Design_](https://bradfrost.com/blog/post/atomic-web-design/) pero se mantiene de forma separada para agilizar el acceso al desarrollador y facilitar un módulo independiente desde el que importar las páginas.
+
+> Nota: el orden de los _imports_ en los archivos es relevante para la calidad y legibilidad del código
+
+##### Layout
+
+- carpeta: `frontend/src/layout`
+
+En este módulo se encuentran las configuraciones de estilo y diseño de la estructura base de la app.
+
+Se ofreceran estructuras tales como:
+
+- Barra de navegación
+- Plantilla de página
+- Barra lateral
+- Header / Footer
+- Páginas a pantalla completa
+
+Resulta de gran utilidad mantener estas estructuras agenas al resto de componentes para poder, de forma sencilla, visualizar las bases visuales de la app.
 
 ##### Enrutado dinámico
 
 - Modulo usado: _React Router v6_
-- Documentación: _docs_
 - Carpeta: `frontend/src/routes`
 
 La base de la arquitectura de la app se basa en el enrutado dinámico proporcionado por _React Router v6_.
@@ -226,7 +245,6 @@ Para llevar acabo este proceso se ha creado un archivo principal que gestiona la
 ##### Servicios de obtención de datos
 
 - Modulos usados: _React Query_ / _Axios_
-- Documentación: _docs_
 - Carpeta: `frontend/src/services`
 
 Los servicios ofrecidos por la API de Django son consumidos mediante la librería de peticiones http _axios_.
@@ -244,7 +262,6 @@ En los servicios implementados se listan las funciones de peticiones mediante _a
 ##### Tipos de datos
 
 - Modulos usados: _Typescript_
-- Documentación: _docs_
 - Carpeta: `frontend/src/types`
 
 _Typescript_ permite definir los tipos de datos que se usarán en la app, para facilitar la comprensión de los mismos y para prever errores.
@@ -273,27 +290,60 @@ Se destacan funciones para:
 
 ##### Estilo y tema
 
+- Módulos usados: _mui_ / _tailwind_
+- Carpeta: `frontend/src/styles`
+
 El estilado de los componentes se realiza mediante el uso de librerías como _tailwind_.
 
 Para evitar la implementación de todos los componentes más básicos, se hace uso de una libería de componentes, _mui_, que ofrece componentes reutilizables siguiendo las directivas de diseño de _Material UI_.
 
-TODO: ...
+Para ambos módulos se mantienen ficheros de configuración donde se especifican los valores de ciertos _design tokens_, es decir, valores de espaciados, colores, tamaños, etc.
 
 ##### Autenticación
 
-TODO: ...
+La autenticación esta gestionada mediante sesión y token en el backend.
+
+Para iniciar sesión o registrarse, se hace uso de formularios de autenticación y de registro que mediante los _hooks_ de _react query_ envían los datos al backend y reciben el token de sesión en el frontend.
+
+Una vez la solicitud de inicio de sesión o registro sea respondida, el proveedor de autenticación de la app añade interceptores que detectan la recepción de un token y la guardan en el _localStorage_ del navegador y se encarga de gestionarlo y proveerlo a todas las peticiones _axios_ que se hagan posteriormente.
+
+Tanto el usuario activo como ciertos datos de sesión son guardados en el almacén de estado de la app gracias a los _hooks_ del sistema de alamacenamiento.
+
+Además, el sistema de enrutado consultará al proveedor de autenticación para saber si el usuario está autenticado o no y ofrecer así ciertas páginas solo si existe una sesión activa.
 
 ##### Almacenamiento del estado
 
-TODO: ...
+Las aplicaciones dinámicas prevalecen en continuo cambio y ciertos componentes son renderizados y eliminados del _dom_ frecuentemente durante la navegación por las distintas páginas y el uso de las diferentes funcionalidades.
+
+Es por ello que se require de la posibilidad de almacenar ciertos valores en variables de estado que prevalecen y son ofrecidas a todos los componentes, sin importar la jerarquía de los mismos.
+
+Para el almacenamiento del estado de la app, se hace uso de la API base de react, tomando los hooks _useContext_ y _useReducer_ como la base de una implementación personalizada de un almacén de estado.
+
+Se obtiene así una implementación ligera y sencilla, libre de dependencias, legible y fácil de usar y extender.
+
+Adicionalmente se ofreceran _hooks_ personalizados para acceder a los datos almacenados y a las funciones para añadir, modificar y eliminar los mismos.
 
 ##### Gestión de errores
 
-TODO: ...
+Para la gestión de errores al realizar peticiones a la API, se hará uso de un componente denominado "manipulador de errores" o _errorHandler_.
+
+Este componente, mediante interceptores de _axios_, detecta los errores y los muestra en una notificación emergente, sin importar la ruta o página en la que el usuario se encuentre.
+
+De esta forma se unifica la gestión y visualización de errores, evitando tener que gestionarlas en componentes concretos para cada petición realizada.
+
+Adicionalmente, se proveerá de un componente _error_ que ofrecerá funcionalidad de procesado de errores de tipo _AxiosError_, gestionando el estado, los mensajes de error y el tipo del mismo, para poder así ofrecer un mensaje relevante al usuario.
 
 ##### Gestión de notificaciones
 
-TODO: ...
+Para la gestión de notificaciones se realiza un proceso similar al de la gestión de errores, pero con un componente denominado "Proveedor de notificaciones" o _notificationProvider_.
+
+El componente _notificationProvider_, mediante interceptores de _axios_, detectará las notificaciones recibidas en las respuestas de las peticiones a la API y las mostrará en una notificación emergente, sin importar la ruta o página en la que el usuario se encuentre.
+
+Adicionalmente, en la vista de notificaciones, se mostrarán todas las que se mantengan en estado además de consultar las últimas 10, para mantener la vista actualizada.
+
+Una vez el usuario abandone la vista todas las notificaciones visualizadas serán marcadas como vistas.
+
+Se consumirá, de forma paralela, el número de notificaciones no leídas y se mostrará en el menú de navegación, a la vez que se mantiene el valor en el almacén de estado.
 
 #### Problemas, decisiones y soluciones
 
