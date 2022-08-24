@@ -88,7 +88,7 @@ Consiguiendo con esta estructura una mayor simplicidad y division de responsabil
 #### Modelo
 
 ![doit-architecture-Backend drawio](https://user-images.githubusercontent.com/61872564/186218562-46eaf7f2-669e-4669-8b1c-711b863d8d31.png)
-![doit-architecture-Modular drawio](https://user-images.githubusercontent.com/61872564/185985684-fdad7a68-c2b3-49a9-acc7-628682300ac2.png)
+![doit-architecture-Modular drawio](https://user-images.githubusercontent.com/61872564/186482425-1441497a-6bae-4c07-b4e5-f6fc1b03df88.png)
 
 #### Subsistemas
 
@@ -104,17 +104,17 @@ Ademas se preveen de paquetes python auxiliares al desarrollo:
 - Utils: donde se generará un archivo .py por utilidad requerida. En cada archivo de utilidad se generán funciones ampliamente usadas por los modulos para fomentar la reutilizacion de codigo.
 - Auth: donde se generan utilidades necesarias para la autentificacion en la aplicación.
 
-# Autentificación
+##### Autentificación
 
 En la autentificacion se ha tomado la decision de usar la libreia allAuth la cual nos permitira una gestion sencilla y rapida de los tokens de las apliacicones externas ademas de una autentificascion mas robusta en la aplicacion. Para hacer uso de esta libreria era necesario el uso de postgres como base de datos de autentificacion.
 Para poder integrar AllAuth al uso de mongoDB se va a generar una gestion de usuarios personalizada que permita una relacionar ambas entidades en todo momento, asi se podra acceder tanto a los datos de mongo relacionados con el usuario como a los tokens de apis extarnas.
 
-# Notificaciones
+##### Notificaciones
 
 Para las notificaciones se va a llevar a cabo un archivo de utilidades donde se implemntaran funciones que ofrezcan generacion de notificaciones personalizadas en base al usuario.
 Para cada endpoint en el que sea necesario notificar se desarrollara una implementacion personalizada que genere una notificaicon ademas de la operacion CRUD que fuera a realizar en base de datos.
 
-# Logros
+##### Logros
 
 Para los logros tambien se desarrollara un archivo de utiliades donde se implementaran funciones que generen una relacion entre el usaurio y el logro(TODO cambiar uml).
 Los logros se generaran en populate inicial donde se definiran todos los logros del sistema, ya que si no se puebla la base de datos de logros pdoria generar inchorenciasd con el front de la aplicacion.
