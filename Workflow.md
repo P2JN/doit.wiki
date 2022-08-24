@@ -1,23 +1,34 @@
-# workflow
+# Proceso de contribución
 
-## planning
+## Planificación
 
-Tareas, tableros y organización
+Las tareas o correcciones a realizar deben definirse como issues e incluirse en el proyecto y tablero correspondiente.
+
+Tareas, tableros y organización:
 [click here](https://github.com/orgs/P2JN/projects/1/views/1)
 
-### issue templates
+### Crear un issue
 
-- Backlog: Plantilla de backlog
+Para crear un issue pulse [aquí](https://github.com/P2JN/doit/issues/new/choose)
+
+Se deben seguir una de las plantillas predefinidas:
+
+- Backlog: Plantilla de backlog de tareas
 - Bug report: Reporte de un error en una funcionalidad
 - Change request: Petición de cambio de una funcionalidad existente
 - Planning: Planificación de la iteración
 - Retro: Retrospectiva de la iteración
 - Review: Review de la iteración
 - Story: Historias de usuario de desarrollo
+- Task: Tarea técnica concreta (no tiene por qué estar relacionada con un objetivo)
 
-### kanban
+### Tableros
 
-Se usaran tableros Kanban para la gestión de los sprints e iteraciones
+Se hace uso del [nuevo sistema de gestión de projectos de github](https://github.com/P2JN/doit/projects/1). Esto facilita la organización por hitos, la búsqueda, el filtrado y la gestión de tareas, así como, definición de campos numéricos o fechas que facilitan la estimación de tareas y la [visualización en gráficos](https://github.com/orgs/P2JN/projects/1/insights) de ciertas métricas de progreso.
+
+Se usan tableros (tanto listados como kanban) para la gestión de los sprints e iteraciones.
+
+Las principales columnas de los tableros kanban son:
 
 - **Conception**: Tareas sin milestone, no asignadas, sin definición, por refinar ...
 - **ToDo**: Tareas asignadas a la milestone en curso y normalmente a un desarrolador
@@ -25,25 +36,27 @@ Se usaran tableros Kanban para la gestión de los sprints e iteraciones
 - **Review**: Tareas finalizadas esperando a ser validadas por otro desarrollador mediante peer review (deben incluir un comentario con una guía para testear y los criterios de aceptación)
 - **Done**: Tareas finalizadas, revisidas y mergueadas a develop.
 
-## working on issues
+## Trabajando con issues
 
 ### creación
 
 - En conjunto: se crean tareas generales y se dividen responsabilidades
 - Jefes de equipo: pueden dividir y restructurar sus tareas
 
-> nota: siempre se deben usar issue templates para mantener coherencia y consistencia entre tareas
+> nota: siempre se deben usar una plantilla de issue para mantener coherencia y consistencia entre tareas
 
 ### resolución
 
-- Las tareas se mueven de columna en los boards según el estado en el que están
-- Una vez terminadas se mantienen en review donde el jefe de equipo deberan asegurar que se cumplen los criterios de aceptación
+- Las tareas se mueven de columna en los tableros según el estado en el que se encuentran
+- Una vez terminadas se mantienen en review donde los jefes de equipo deberan asegurar que se cumplen los criterios de aceptación
 
-## branching, gitflow
+## Política de ramificación, (gitflow)
 
 ![gitflow](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=62)
 
-## commiting
+## Commits
+
+Se debe seguir la siguiente plantilla de commit:
 
 ```md
 #task - <type>: <description>
@@ -53,37 +66,41 @@ Se usaran tableros Kanban para la gestión de los sprints e iteraciones
 [optional footer(s)]
 ```
 
-### commit types
+> nota: puede solicitarse la instalación de un cli hook que facilita la construcción del mensaje de commit
 
-- **fix**: a commit of the type fix patches a bug in your codebase
-- **feat**: a commit of the type feat introduces a new feature to the codebase
-- **wip**: a commit of the type wip is still in progress, which means that is a part of a bigger fix or feat
-- **test**: a commit of type test introduces a new test suite o test case to the codebase
-- **ci**: a commit of type ci is adding configuration or integration functionality
-- **style**: a commit of type style is adding styles to some part of the frontend
-- **refactor**: a commit of type refactor is refactoring code
+### tipos de commit
 
-## reviewing
+- **fix**: arregla un bug en el código
+- **feat**: introduce una nueva funcionalidad
+- **wip**: introduce trabajo en progreso que forma parte de un fix o feat mayor, 
+- **test**: introduce tests en el código
+- **ci** / **config**: introduce configuración y gestión de la integración y/o despliegue
+- **style**: introduce estilos y/o mejoras visuales en el código
+- **refactor**: refactoriza cierta funcionalidad existente
 
-### PRs
+## Revisión
+
+### Pull Requests
+
+Deben seguir la siguiente plantilla:
 
 ```md
 closes #task
 
-## changes
+## cambios
 
 - a
 - b
 - c
 
-## steps to review
+## test / pasos para testear
 
 - a
 - b
 - c
 ```
 
-### peer review
+### Revisión de código, (peer review)
 
 - seguir los pasos de revisión de la PR
 - iniciar review de github
@@ -100,13 +117,15 @@ closes #task
 - b presenta errores
 ```
 
-## integrating
+## Integración
+
+El proceso de desarrollo está dividido en backend y frontend, por tanto es necesario definir un flujo de trabajo que concluya con la integración del trabajo de cada una de las partes.
 
 ### frontend
 
 - implementa la interfaz
 - usa dummies para probar la interfaz
-- espera a la implementación del backend
+- espera o parte de la implementación del backend
 - implementa las API calls y las añade
 - comprueba la correcta integración
 
@@ -118,12 +137,20 @@ closes #task
 - facilita petición/respuesta de prueba
 - comunica la finalización al frontend
 
-## releasing
+## Lanzamiento
+
+A la hora de realizar una release, se sigue versionado semántico
 
 - versionado semántico:
   - **x.y.z**
   - x = mayor
   - y = minor
   - z = patch
-- release
-  - automatizado por github actions (mergeo de rama release a main)
+- tag
+  - manual en el repositorio
+- package / imagen
+  - automatizado por github actions (al mergear de rama release a main)
+
+
+
+> véase [despliegue](https://github.com/P2JN/doit/wiki/Despliegue) para obtener información sobre los entornos de despliegue
