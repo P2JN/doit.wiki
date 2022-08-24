@@ -92,33 +92,62 @@ Consiguiendo con esta estructura una mayor simplicidad y division de responsabil
 
 #### Subsistemas
 
+#### Subsistemas
+
 ##### Organización
 
 La estructura del backend parte de la division de responsabilidades y el desarrollo de funcionalidades independientes de manera modular, por lo tanto se ha llevado a cabo un modulo para cada funcionalidad necesaria en el backend donde se han definido los siguientes elementos:
 
-- Models
-- Serializers
-- Tests
-- Views
-Ademas se preveen de paquetes python auxiliares al desarrollo:
-- Utils: donde se generará un archivo .py por utilidad requerida. En cada archivo de utilidad se generán funciones ampliamente usadas por los modulos para fomentar la reutilizacion de codigo.
-- Auth: donde se generan utilidades necesarias para la autentificacion en la aplicación.
+- Models: Donde se almacenaran los modelos de los documentos relacionados con el modulo
+- Serializers: Donde se describirá como se deserializara y serializara los objetos python a json.
+- Tests: Donde se almacenaran los test relacionados con el modulo principalmente los test de las views
+- Views: Donde se almacenara el código de los controladores RESTfull relacionados con el modulo sobre todo operaciones CRUD sobre modelos definidos en el archivo models y endpoints personalizados de estos modelos
+Ademas se prevén de paquetes python auxiliares al desarrollo:
+- Utils: donde se generará un archivo .py por utilidad requerida. En cada archivo de utilidad se generan funciones ampliamente usadas por los módulos para fomentar la reutilización de código.
+- Auth: donde se generan utilidades necesarias para la autentificación en la aplicación.
+
+##### ModelViewSet
+
+En el desarrollo de las apis de los diferentes modelos se utilizara la librería de Django restframework que ofrece una utilidad llamada model viewSet que implementa de manera sencilla y en pocas lineas operaciones CRUD del modelo que se necesite. Ademas ofrece la posibilidad de implementar procesos adicionales personalizados, permitiendo asi alterar/añadir operaciones extras.
 
 ##### Autentificación
 
-En la autentificacion se ha tomado la decision de usar la libreia allAuth la cual nos permitira una gestion sencilla y rapida de los tokens de las apliacicones externas ademas de una autentificascion mas robusta en la aplicacion. Para hacer uso de esta libreria era necesario el uso de postgres como base de datos de autentificacion.
-Para poder integrar AllAuth al uso de mongoDB se va a generar una gestion de usuarios personalizada que permita una relacionar ambas entidades en todo momento, asi se podra acceder tanto a los datos de mongo relacionados con el usuario como a los tokens de apis extarnas.
+En la autentificación se ha tomado la decision de usar la librería allAuth, que nos permitirá además de una gestión sencilla y rápida de los tokens de las aplicaciones externas, una autentificación más robusta en la aplicación. Para hacer uso de esta librería era necesario el uso de PostgreSQL como base de datos de autentificación.
+Para poder integrar AllAuth al uso de mongoDB se va a generar una gestión de usuarios personalizada que permita relacionar ambas entidades en todo momento, asi se podrá acceder tanto a los datos de mongo relacionados con el usuario como a los tokens de apis externas.
 
 ##### Notificaciones
 
-Para las notificaciones se va a llevar a cabo un archivo de utilidades donde se implemntaran funciones que ofrezcan generacion de notificaciones personalizadas en base al usuario.
-Para cada endpoint en el que sea necesario notificar se desarrollara una implementacion personalizada que genere una notificaicon ademas de la operacion CRUD que fuera a realizar en base de datos.
+Se realizará un archivo de utilidades donde se implementaran funciones que ofrezcan generación de notificaciones personalizadas en base al usuario.
+En cada endpoint en el que se necesite notificar al usuario sobre cualquier información sobre la entidad con la que se este operando, se desarrollara una implementación personalizada del modelViewSet que genere una notificación una notificación para el usuario.
+
+Para la integración de esta funcionalidad con el frontend se ha tomado la decision de notificar en tiempo real solo de las notificaciones en las que el destinatario sea el mismo que esta interactuando con la aplicación por ejemplo: crear una nueva meta, registrar un progreso..
+En cambio para las notificaciones recibidas por otros usuarios simplemente se almacenaran y cuando el usuario acceda de nuevo podrá apreciar que tiene una notificación nueva ejemplo: un usuario te ha dado like, un usuario te ha seguido...
 
 ##### Logros
 
-Para los logros tambien se desarrollara un archivo de utiliades donde se implementaran funciones que generen una relacion entre el usaurio y el logro(TODO cambiar uml).
-Los logros se generaran en populate inicial donde se definiran todos los logros del sistema, ya que si no se puebla la base de datos de logros pdoria generar inchorenciasd con el front de la aplicacion.
-Para cada endpoitn en el que sea necesario se realizara una implementacion personalizada que llame a estas utilidades.
+Se desarrollara un archivo de utilidades donde se implementaran funciones que generen una relación entre el usuario y el logro(TODO cambiar uml).
+
+Los logros se generaran en populate inicial donde se definirán todos los logros del sistema, este populate debe realizarse cada vez que se inicien de cero las bases de datos de la aplicación ya que si no se puebla la base de datos de logros podría generar incoherencias con el front de la aplicación.
+
+Para cada endpoint en el que sea necesario se realizara una implementación personalizada del modelViewSet relacionado con la entidad implicada que llamara a la función que necesite del archivo de utilidades.
+
+##### Sistema de recomendaciones
+
+Debido a que doit es en gran parte una aplicación en la que el ámbito social se encuentra muy presente, se ha decido desarrollar un sistema de recomendación en python a partir de los datos almacenados en la base de datos de mongoDB. Se pretende principalmente desarrollar recomendaciones de las tres entidades mas importantes de la aplicación:
+
+- Users
+- Goals
+- Posts
+
+Para este propósito se pretende desarrollar una serie de endpoints personalizados a los módulos correspondientes a estas entidades que serian Goals y Social. Estos endpoints solo ofrecerían la operación GET y en ellos se realizara la lógica personalizada necesaria para dar una recomendación en base al usuario y los datos almacenados relacionados con este. Se espera que esta implementación resulte bastante costosa en términos de rendimiento ya que el numero de operaciones a realizar es bastante grande y mas debido a las operaciones relaciones sobre mongoDb las cuales resultan muy costosas debido a que es una base de datos noSQL. Por ello se van a limitar estas operaciones de base de datos para que solo consulte un numero limitado de datos y siempre priorizando los datos más actualizados.
+
+##### Gestión de permisos
+
+Para la gestión de permisos se va a seguir una estructura por interceptores de los diferentes endpoints de la aplicación, para ello se utilizara la clase que implementa interceptores de permisos personalizados de Django Rest Framework
+
+##### Paginación
+
+##### Integracion con aplicaciones de terceros
 
 #### Problemas, decisiones y soluciones
 
