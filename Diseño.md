@@ -163,7 +163,7 @@ Además se prevé almacenar gran parte de esta información para aconsejar al us
 
 ##### AllAuth
 
-AllAuth ha ido uno de los mayores inconvenientes en el backend, aunque sea una librería muy completa tiene muchas incompatibilidades debido a que su uso esta pensado para un sistema Django usando una base relacional y sin APIRest.
+AllAuth es uno de los mayores inconvenientes en el backend, aunque sea una librería muy completa tiene muchas incompatibilidades debido a que su uso esta pensado para un sistema Django usando una base relacional y sin APIRest.
 
 A pesar de estas dificultades AllAuth es la única librería que nos ofrece tantas facilidades para integrar con tantos sistemas externos diferentes, por tanto se decidió usar PostgresSQL para almacenar toda la información de autentificación y mongo para almacenar el resto de datos. Para la incompatibilidad de AllAuth con las APIRest se usara una librería llamada dj-rest-auth que adapta la autentificación de allAuth a rest.
 
