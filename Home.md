@@ -39,3 +39,9 @@ El **desarrollo** del proyecto se lleva acabo siguiendo el flujo iterativo y de 
 - [Cierre]()
 
 > El anterior índice no pretende detallar el contenido de los documentos, acceda a los enlaces para poder visualizar indices concretos de contenido de cada página.
+
+
+### Instalación, despliegue y contribución
+
+- [Despliegue](https://github.com/P2JN/doit/wiki/Despliegue)
+- [Contribuir](https://github.com/P2JN/doit/wiki/Workflow)
