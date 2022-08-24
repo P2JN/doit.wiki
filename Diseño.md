@@ -11,7 +11,7 @@ Puede consultarse en la siguiente vista del proyecto: [Backlog](https://github.c
 
 Este modelo trata de explicar la modularidad funcional dentro del conjunto de soluciones técnicas que conforman el proyecto.
 [draw.io](https://drive.google.com/file/d/1UW3pdAxXR9LkUQMYNfwTdaSfKm7TtaLz/view?usp=sharing)
-![doit-architecture-Modular drawio](https://user-images.githubusercontent.com/61872564/185985684-fdad7a68-c2b3-49a9-acc7-628682300ac2.png)
+![doit-architecture-Modular drawio](https://user-images.githubusercontent.com/61872564/186482425-1441497a-6bae-4c07-b4e5-f6fc1b03df88.png)
 
 ## Modelo arquitectónico
 
