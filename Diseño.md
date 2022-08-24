@@ -5,7 +5,7 @@ Puede consultarse en la siguiente vista del proyecto: [Backlog](https://github.c
 ## Modelo conceptual
 
 [draw.io](https://drive.google.com/file/d/1UW3pdAxXR9LkUQMYNfwTdaSfKm7TtaLz/view?usp=sharing)
-![doit drawio](https://user-images.githubusercontent.com/61872564/177054258-c6e17f1c-8877-4294-9ecf-05132fe065d2.png)
+![doit drawio](https://user-images.githubusercontent.com/61872564/186488255-5ec5025d-1a1c-40b0-a30c-992b9db013a5.png)
 
 ## Modelo modular
 
