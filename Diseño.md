@@ -161,7 +161,7 @@ Además se prevé almacenar gran parte de esta información para aconsejar al us
 
 #### Problemas, decisiones y soluciones
 
-# AllAuth
+##### AllAuth
 
 AllAuth ha ido uno de los mayores inconvenientes en el backend, aunque sea una librería muy completa tiene muchas incompatibilidades debido a que su uso esta pensado para un sistema Django usando una base relacional y sin APIRest.
 
