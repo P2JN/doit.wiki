@@ -95,15 +95,17 @@ Consiguiendo con esta estructura una mayor simplicidad y division de responsabil
 
 La estructura del backend parte de la division de responsabilidades y el desarrollo de funcionalidades independientes de manera modular, por lo tanto se ha llevado a cabo un modulo para cada funcionalidad necesaria en el backend donde se han definido los siguientes elementos:
 
-- Models
-- Serializers
-- Tests
-- Views
+- Models: Donde se almacenaran los modelos de los documentos relacionados con el modulo
+- Serializers: Donde se describirá como se deserializara y serializara los objetos python a json.
+- Tests: Donde se almacenaran los test relacionados con el modulo principalmente los test de las views
+- Views: Donde se almacenara el código de los controladores RESTfull relacionados con el modulo sobre todo operaciones CRUD sobre modelos definidos en el archivo models y endpoints personalizados de estos modelos
+Ademas se prevén de paquetes python auxiliares al desarrollo:
+- Utils: donde se generará un archivo .py por utilidad requerida. En cada archivo de utilidad se generan funciones ampliamente usadas por los módulos para fomentar la reutilización de código.
+- Auth: donde se generan utilidades necesarias para la autentificación en la aplicación.
 
-Ademas se preveen de paquetes python auxiliares al desarrollo:
+##### ModelViewSet
 
-- Utils: donde se generará un archivo .py por utilidad requerida. En cada archivo de utilidad se generán funciones ampliamente usadas por los modulos para fomentar la reutilizacion de codigo.
-- Auth: donde se generan utilidades necesarias para la autentificacion en la aplicación.
+En el desarrollo de las apis de los diferentes modelos se utilizara la librería de Django restframework que ofrece una utilidad llamada model viewSet que implementa de manera sencilla y en pocas lineas operaciones CRUD del modelo que se necesite. Ademas ofrece la posibilidad de implementar procesos adicionales personalizados, permitiendo asi alterar/añadir operaciones extras.
 
 ##### Autentificación
 
@@ -120,7 +122,7 @@ En cambio para las notificaciones recibidas por otros usuarios simplemente se al
 
 ##### Logros
 
-Se desarrollara un archivo de utilidades donde se implementaran funciones que generen una relación entre el usuario y el logro(TODO cambiar uml).
+Se desarrollara un archivo de utilidades donde se implementaran funciones que generen una relación entre el usuario y el logro.
 
 Los logros se generaran en populate inicial donde se definirán todos los logros del sistema, este populate debe realizarse cada vez que se inicien de cero las bases de datos de la aplicación ya que si no se puebla la base de datos de logros podría generar incoherencias con el front de la aplicación.
 
@@ -138,15 +140,32 @@ Para este propósito se pretende desarrollar una serie de endpoints personalizad
 
 ##### Gestión de permisos
 
-Para la gestión de permisos se va a seguir una estructura por interceptores de los diferentes endpoints de la aplicación, para ello se utilizara la clase que implementa interceptores de permisos personalizados de Django Rest Framework
+Para la gestión de permisos se va a seguir una estructura por interceptores de los diferentes endpoints de la aplicación, para ello se utilizara la clase que implementa interceptores de permisos personalizados de Django Rest Framework llamado permissions.
 
-##### Paginación
+Se pretende desarrollar/utilizar interceptores de seguridad generales para todas las vistas de dos tipos:
 
-##### Integracion con aplicaciones de terceros
+- IsAuthenticated: Este es interceptor ya posee Django Rest Framework el cual permite comprobar si el usuario que accede al endpoint esta logeado.
+- IsOwnerOrReadOnly: Este interceptor sera un interceptor personalizado que comprobara si el usuario tiene permisos para operar con el recurso al que esta intentando acceder.
+
+Por ultimo se desarrollaran mas interceptores personalizados según la necesidades de especiales de los endpoints, ya qeu es posible que muchos de ellos posean una lógica compleja o diferente a los de la mayoría en cuanto a permisos.
+
+##### Integración con aplicaciones de terceros
+
+Con el uso y la adaptación de la librería de AllAuth pretendemos poder autentificarnos en apis externas de terceros, para poder acceder a información extra sobre el usuario y ofrecer otros métodos de login como es el login a través de google.
+
+Sobre todo AllAuth nos ofrece una gestión del token completamente automatizada ya que la librería se encargaría de solicitarlo, almacenarlo, refrescarlo.. Ademas se integra muy bien con la autentificación nativa de Django.
+
+Para implementar la integración con otras aplicaciones se harán uso de estos tokens pudiéndose acceder a ellos a traves de la relación con el usuario desde las vistas que los necesiten.
+
+Además se prevé almacenar gran parte de esta información para aconsejar al usuario y ofrecer diversas métricas.
 
 #### Problemas, decisiones y soluciones
 
-...
+# AllAuth
+
+AllAuth ha ido uno de los mayores inconvenientes en el backend, aunque sea una librería muy completa tiene muchas incompatibilidades debido a que su uso esta pensado para un sistema Django usando una base relacional y sin APIRest.
+
+A pesar de estas dificultades AllAuth es la única librería que nos ofrece tantas facilidades para integrar con tantos sistemas externos diferentes, por tanto se decidió usar PostgresSQL para almacenar toda la información de autentificación y mongo para almacenar el resto de datos. Para la incompatibilidad de AllAuth con las APIRest se usara una librería llamada dj-rest-auth que adapta la autentificación de allAuth a rest.
 
 ### Frontend
 
