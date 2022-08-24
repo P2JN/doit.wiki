@@ -88,7 +88,6 @@ Consiguiendo con esta estructura una mayor simplicidad y division de responsabil
 #### Modelo
 
 ![doit-architecture-Backend drawio](https://user-images.githubusercontent.com/61872564/186218562-46eaf7f2-669e-4669-8b1c-711b863d8d31.png)
-![doit-architecture-Modular drawio](https://user-images.githubusercontent.com/61872564/186482425-1441497a-6bae-4c07-b4e5-f6fc1b03df88.png)
 
 #### Subsistemas
 
