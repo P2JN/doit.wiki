@@ -4,22 +4,26 @@ El proyecto ha sido dockerizado desde su inicio buscando que el CI/CD sea sencil
 
 ### Local
 
-En un entorno local, se puede desplegar el proyecto tanto manualmente, instanciando Mongo como un servicio y ejecutando el proyecto django mediante el comando `./manage.py runserver` habiendose construido el frontend previamente con `npm install && npm run build`.
+En un entorno local, se puede desplegar el proyecto tanto manualmente, instanciando Mongo y postgres como servicios y ejecutando el proyecto django desde la raíz mediante el comando `./manage.py runserver` habiendose construido el frontend previamente con `cd frontend && nvm use && npm install && npm run build`.
 
-Adicionalmente, puede ejecutarse la aplicación completa mediante la configuración de docker-compose local. Para ello basta con construir la imagen de la aplicación con `docker build .` y posteriormente correr `docker-compose up`.
+Para agilizar el desarrollo frontend se puede instanciar un proceso paralelo que, mediante _hot module reloader_, mantiene los cambios de la app en vivo y, gracias a configuraciones de CORS en el backend, puede comunicarse correctamente con la API de django. Para ello ejecutese, desde la raíz, `cd frontend && nvm use && npm install && npm start`
 
-Los archivos locales son: [Dockerfile](https://github.com/P2JN/doit/blob/main/Dockerfile) y [docker-compose.yml](https://github.com/P2JN/doit/blob/main/docker-compose.yml)
+> Nota: se recomienda el uso de nvm pero también puede ignorarse y usar la versión de npm instalada en su local, no se garantiza que no hayan errores con veriones de node inferiores a la 16. 
+
+Adicionalmente, puede ejecutarse la aplicación completa mediante la configuración de `docker-compose` local. Para ello basta con construir la imagen de la aplicación con `docker build .` y posteriormente ejecutar `docker-compose up`.
+
+Los archivos locales de docker son: [Dockerfile](https://github.com/P2JN/doit/blob/main/Dockerfile) y [docker-compose.yml](https://github.com/P2JN/doit/blob/main/docker-compose.yml)
 
 
 ### Producción y Test
 
-Mediante pipelines de release se construyen y publican en un registro privado en github (github container registry) las imagenes de los contenedores correspondientes a la rama de desarrollo (development) y la rama de producción (main).
+Mediante pipelines de release se construyen y publican en nuestro [registro privado](https://github.com/orgs/P2JN/packages) en github (github container registry) las imagenes de los contenedores correspondientes a la rama de desarrollo (development) y la rama de producción (main), así como, los correspondientes a las bases de datos a usar.
 
-Adicionalmente, se ha construido manualmente y subido al registro privado una imagen de mongo para evitar dependencias con registros externos y agilizar el despliegue en Azure.
+Para las imagenes de las bases de datos a usar, se han construido manualmente y subido al registro privado imagenes de mongo y postgres para evitar dependencias con registros externos y agilizar el despliegue en Azure.
 
-Posteriormente, en Azure, se mantinen dos aplicaciones diferentes en las que mediante un archivo de configuración de composición concreto para azure, se despliegan contenedores de la base de datos y la aplicación que se obtienen del registro privado de la organización en github. 
+Posteriormente, en Azure, se mantinen dos aplicaciones diferentes en las que, mediante un archivo de configuración de composición concreto para azure, se despliegan contenedores de las base de datos y la aplicación que se obtienen del registro privado de la organización en github.
 
-Archivo de configuración en azure: [azure-compose.yml](https://github.com/P2JN/doit/blob/main/azure-compose.yml)
+Archivo de configuración de composición (docker-compose) para azure: [azure-compose.yml](https://github.com/P2JN/doit/blob/main/azure-compose.yml)
 
 
 ## Enlaces
