@@ -91,8 +91,6 @@ Consiguiendo con esta estructura una mayor simplicidad y division de responsabil
 
 #### Subsistemas
 
-#### Subsistemas
-
 ##### Organización
 
 La estructura del backend parte de la division de responsabilidades y el desarrollo de funcionalidades independientes de manera modular, por lo tanto se ha llevado a cabo un modulo para cada funcionalidad necesaria en el backend donde se han definido los siguientes elementos:
