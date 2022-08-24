@@ -10,7 +10,6 @@ Puede consultarse en la siguiente vista del proyecto: [Backlog](https://github.c
 ## Modelo modular
 
 Este modelo trata de explicar la modularidad funcional dentro del conjunto de soluciones técnicas que conforman el proyecto.
-
 [draw.io](https://drive.google.com/file/d/1UW3pdAxXR9LkUQMYNfwTdaSfKm7TtaLz/view?usp=sharing)
 ![doit-architecture-Modular drawio](https://user-images.githubusercontent.com/61872564/185985684-fdad7a68-c2b3-49a9-acc7-628682300ac2.png)
 
@@ -20,13 +19,15 @@ Este modelo trata de explicar la modularidad funcional dentro del conjunto de so
 
 ### App
 
-![doit-architecture-App drawio (2)](https://user-images.githubusercontent.com/61872564/177201018-ddecfbcf-1757-4691-9f5e-5c4a9bf8a554.png)
-
-### Backend
-
 #### Intro
 
-La arquitectura del backend se fundamenta en una aplicación django y en su integración mediante el uso de librerías python con las bases de datos mongoDB y Postgresql. A continuación procedemos a detallar cada una de ellas:
+La arquitectura de Doit se fundamenta en una aplicación django y en su integración mediante el uso de librerías python con las bases de datos mongoDB y Postgresql.
+
+#### Modelo
+
+![doit-architecture-App drawio (2)](https://user-images.githubusercontent.com/61872564/177201018-ddecfbcf-1757-4691-9f5e-5c4a9bf8a554.png)
+
+#### Subsistemas
 
 ##### Django
 
@@ -56,7 +57,7 @@ Es una librería que sirve de auxiliar al ORM de Django. Ofrece un mapeado entre
 
 Además, MongoEngine posee una extensión que permite trabajar con el Django haciendo que se puedan seguir usando operaciones que facilitan el desarrollo web como son los queryset.
 
-En nuestra aplicación, mediante PyMongo, MongoEngine sirve de intermediario para facilitar la comunicación con MongoDB y se encarga de traducir los documentos de la bd para que Django, mediante su ORM, pueda tratarlos como objetos python.
+En nuestra aplicación, mediante PyMongo, MongoEngine sirve de intermediario para facilitar la  comunicación con MongoDB y se encarga de traducir los documentos de la bd para que Django, mediante su ORM, pueda tratarlos como objetos python.
 
 ###### PyMongo
 
@@ -72,13 +73,52 @@ En nuestra aplicación Postgresql es el encargado de almacenar información de a
 
 Para la integración de Postgresql hemos hecho uso de la librería psycopg2 que driver de base datos que permite a Django generar cursores e interactuar con la base de datos.
 
+### Backend
+
+#### Intro
+
+El backend de la aplicación se basa en una api rest implementada mediante el framework de desarrollo Django de python, el cual permite desarrollar una aplicacion muy rapida, segura y esclable de forma sencilla.
+
+Para la arquitectura de la aplicacion se sigue una estructura por modulos en los que las diferentes funcionalidades de la aplicacion se encuentran divididos en paquetes de codigo python.
+En cada modulo se sigue un patron de diseño amplimiente conocido que es el modelo MVC(Modelo vista controlador) ya que para cada modulo se define el modelo y el controlador y aunque no se implemente una vista para cada modulo django esta sirviendo una aplicacion react como template para todos los modulos.
+Consiguiendo con esta estructura una mayor simplicidad y division de responsabiliades dentro de la apliación.
+
+> La arquitectura y los subsistemas son detallados a continuación
+
 #### Modelo
 
 ![doit-architecture-Backend drawio](https://user-images.githubusercontent.com/61872564/186218562-46eaf7f2-669e-4669-8b1c-711b863d8d31.png)
+![doit-architecture-Modular drawio](https://user-images.githubusercontent.com/61872564/185985684-fdad7a68-c2b3-49a9-acc7-628682300ac2.png)
 
 #### Subsistemas
 
-...
+##### Organización
+
+La estructura del backend parte de la division de responsabilidades y el desarrollo de funcionalidades independientes de manera modular, por lo tanto se ha llevado a cabo un modulo para cada funcionalidad necesaria en el backend donde se han definido los siguientes elementos:
+
+- Models
+- Serializers
+- Tests
+- Views
+Ademas se preveen de paquetes python auxiliares al desarrollo:
+- Utils: donde se generará un archivo .py por utilidad requerida. En cada archivo de utilidad se generán funciones ampliamente usadas por los modulos para fomentar la reutilizacion de codigo.
+- Auth: donde se generan utilidades necesarias para la autentificacion en la aplicación.
+
+# Autentificación
+
+En la autentificacion se ha tomado la decision de usar la libreia allAuth la cual nos permitira una gestion sencilla y rapida de los tokens de las apliacicones externas ademas de una autentificascion mas robusta en la aplicacion. Para hacer uso de esta libreria era necesario el uso de postgres como base de datos de autentificacion.
+Para poder integrar AllAuth al uso de mongoDB se va a generar una gestion de usuarios personalizada que permita una relacionar ambas entidades en todo momento, asi se podra acceder tanto a los datos de mongo relacionados con el usuario como a los tokens de apis extarnas.
+
+# Notificaciones
+
+Para las notificaciones se va a llevar a cabo un archivo de utilidades donde se implemntaran funciones que ofrezcan generacion de notificaciones personalizadas en base al usuario.
+Para cada endpoint en el que sea necesario notificar se desarrollara una implementacion personalizada que genere una notificaicon ademas de la operacion CRUD que fuera a realizar en base de datos.
+
+# Logros
+
+Para los logros tambien se desarrollara un archivo de utiliades donde se implementaran funciones que generen una relacion entre el usaurio y el logro(TODO cambiar uml).
+Los logros se generaran en populate inicial donde se definiran todos los logros del sistema, ya que si no se puebla la base de datos de logros pdoria generar inchorenciasd con el front de la aplicacion.
+Para cada endpoitn en el que sea necesario se realizara una implementacion personalizada que llame a estas utilidades.
 
 #### Problemas, decisiones y soluciones
 
