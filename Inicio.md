@@ -156,8 +156,8 @@ A partir del sprint 1 toman:
 Pedro:
 
 - Dirección del backend del proyecto.
-- Implementación de módulos restantes (Stats, Assistant, Media).
-- Implementación del subsistema de notificaciones
+- Implementación de módulos restantes (Stats, Assistant, Media) y refinamiento de los módulos base
+- Implementación del subsistema de notificaciones y de recomendaciones
 - Configuración del backend
 - Facilitar información sobre los endpoints implementados para que puedan ser consumidos en el frontend.
 
