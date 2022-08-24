@@ -28,7 +28,7 @@ Archivo de configuración de composición (docker-compose) para azure: [azure-co
 
 ## Enlaces
 
-- local: http://localhost:8000 o http://localhost
+- local: http://localhost:8000 o http://localhost o http:/localhost:3000
 - test: https://doit-test.azurewebsites.net/
 - prod: https://doit-app.azurewebsites.net/
 
