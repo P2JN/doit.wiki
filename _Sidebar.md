@@ -1,4 +1,10 @@
-[Home](https://github.com/P2JN/doit/wiki/Home)
+### [Home](https://github.com/P2JN/doit/wiki/Home)
+
+### Setup
+- [Instalación y despliegue](https://github.com/P2JN/doit/wiki/Despliegue)
+- [Contribuir](https://github.com/P2JN/doit/wiki/Workflow)
+
+### Fases
 
 - Inicio
   - [Constitución](https://github.com/P2JN/doit/wiki/Inicio)
