@@ -1,34 +1,24 @@
 # Acta de constitución
 
-## Version
-
-_07/02/22_ - V0.1 (Propósito, objetivos, y estructura)
-
-_19/02/22_ - V0.2 (Refinado de la versión inicial)
-
-_27/02/22_ - v0.3 (Definición de hitos, costes y entregables)
-
 ## Índice
 
-- [Acta de constitución](#acta-de-constitución)
-  - [Version](#version)
-  - [Índice](#índice)
-  - [Propósito](#propósito)
-  - [Descripción del producto](#descripción-del-producto)
-  - [Objetivos](#objetivos)
-    - [Principales](#principales)
-    - [Segundarios](#segundarios)
-    - [Adicionales](#adicionales)
-  - [Límites Iniciales](#límites-iniciales)
-  - [Riesgos Iniciales](#riesgos-iniciales)
-  - [Costes Equivalentes Previstos](#costes-equivalentes-previstos)
-  - [Entregables](#entregables)
-  - [Hitos del proyecto](#hitos-del-proyecto)
-  - [Estructura de la Organización](#estructura-de-la-organización)
-    - [Dirección y organización](#dirección-y-organización)
-    - [Equipo de desarrollo](#equipo-de-desarrollo)
-    - [Reparto de responsabilidades](#reparto-de-responsabilidades)
-  - [Firmas](#firmas)
+- [Índice](#índice)
+- [Propósito](#propósito)
+- [Descripción del producto](#descripción-del-producto)
+- [Objetivos](#objetivos)
+  - [Principales](#principales)
+  - [Secundarios](#secundarios)
+  - [Adicionales](#adicionales)
+- [Límites Iniciales](#límites-iniciales)
+- [Riesgos Iniciales](#riesgos-iniciales)
+- [Costes Equivalentes Previstos](#costes-equivalentes-previstos)
+- [Entregables](#entregables)
+- [Hitos del proyecto](#hitos-del-proyecto)
+- [Estructura de la Organización](#estructura-de-la-organización)
+  - [Dirección y organización](#dirección-y-organización)
+  - [Equipo de desarrollo](#equipo-de-desarrollo)
+  - [Reparto de responsabilidades](#reparto-de-responsabilidades)
+- [Firmas](#firmas)
 
 ## Propósito
 
@@ -48,28 +38,28 @@ Además, bajo la asistencia y apoyo de un asistente virtual que, de forma humana
 
 ### Principales
 
-| ID      | Issue | Nombre        | Descripcion                                                                      |
+| ID      | Issue | Nombre        | Descripción                                                                      |
 | ------- | ----- | ------------- | -------------------------------------------------------------------------------- |
 | **OP1** | #19   | **Objetivos** | Gestión de diversos tipos de objetivos para cada usuario                         |
 | **OP2** | #20   | **Comunidad** | Gestión de perfiles de usuario y de la interacción social que ocurra entre ellos |
 | **OP3** | #21   | **Planning**  | Planificación de sesiones temporales dedicadas a un objetivo                     |
 
-### Segundarios
+### Secundarios
 
-| ID      | Issue | Nombre        | Descripcion                                                                                                                                                                       |
+| ID      | Issue | Nombre        | Descripción                                                                                                                                                                       |
 | ------- | ----- | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **OS1** | #22   | **Asistente** | Facilitar feedback y recomendaciones de forma humana al usuario en base a los datos recopilados y las acciones realizadas por dicho usuario                                       |
 | **OS2** | #23   | **Métricas**  | Recopilación y Análisis de estadísticas en función del desempeño del usuario en sus objetivos (leaderboards, métricas diarias, mensuales y anuales, excedentes, rendimiento, ...) |
 
 ### Adicionales
 
-| ID      | Issue | Nombre          | Descripcion                                                                                                                                                                                    |
+| ID      | Issue | Nombre          | Descripción                                                                                                                                                                                    |
 | ------- | ----- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **OA1** | #24   | **Integración** | Integración con varias APIs de otras aplicaciones para llevar a cabo trackeos automatizados de objetivos relacionados con dichas aplicaciones, (por ejemplo, commits al día/mes/año en github) |
 
 ## Límites Iniciales
 
-| ID      | Nombre           | Descripcion                                                                             |
+| ID      | Nombre           | Descripción                                                                             |
 | ------- | ---------------- | --------------------------------------------------------------------------------------- |
 | **LI1** | **Personal**     | Solo participan dos directores/desarrolladores en el proyecto                           |
 | **LI2** | **Presupuesto**  | El presupuesto económico de partida es 0€                                               |
@@ -77,7 +67,7 @@ Además, bajo la asistencia y apoyo de un asistente virtual que, de forma humana
 
 ## Riesgos Iniciales
 
-| ID      | Nombre               | Descripcion                                                                                                                                                                                                              |
+| ID      | Nombre               | Descripción                                                                                                                                                                                                              |
 | ------- | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **RG1** | **Gestión Temporal** | Debido a las limitaciones temporales preestablecidas y a la alta complejidad de los objetivos, una mala gestión temporal podría conllevar retrasos o incumplimientos de los objetivos del proyecto                       |
 | **RG2** | **Dependencias**     | Debido a las dependencias que conllevan las integraciones de aplicaciones de terceros con la aplicación base, se identifica la posibilidad de que la incorporación de ciertas aplicaciones resulte inestable             |
@@ -89,7 +79,7 @@ Además, bajo la asistencia y apoyo de un asistente virtual que, de forma humana
 > Estos costes equivalen a los supuestos costes que acarrearía el proyecto.
 > Los costes reales son 0 tal y como indica el LI2.
 
-| ID     | Nombre                   | Descripcion                                   |
+| ID     | Nombre                   | Descripción                                   |
 | ------ | ------------------------ | --------------------------------------------- |
 | **C1** | **Coste Temporal**       | 600h \* 13 €/h = **7800€**                    |
 | **C2** | **Costes de despliegue** | 4 meses \* 6,8096 €/mes = **~27€**            |
@@ -108,7 +98,7 @@ Además, bajo la asistencia y apoyo de un asistente virtual que, de forma humana
 
 | ID      | Fase              | Nombre                 | Descripción                                                                                                                              |
 | ------- | ----------------- | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| **H1**  | **Inicio**        | Consitución inicial    | Definición inicial del proyecto (contexto), objetivos y metodología                                                                      |
+| **H1**  | **Inicio**        | Constitución inicial   | Definición inicial del proyecto (contexto), objetivos y metodología                                                                      |
 | **H2**  | **Planificación** | Definición del Alcance | Definición de alcance, requisitos e historias de usuario                                                                                 |
 | **H3**  | **Planificación** | Planificación Temporal | Realizar una primera planificación inicial temporal                                                                                      |
 | **H4**  | **Planificación** | Definición de Costes   | Realizar una estimación de los costes de personal, material y de costes indirectos                                                       |
@@ -148,11 +138,12 @@ Ambos integrantes (Pedro y Jose) toman la responsabilidad de:
 - La gestión, planificación, dirección, colaboración y coordinación del proyecto.
 - Definición inicial de la arquitectura general de la app
 - Configuración e implementación de la estructura y gestión de bases de datos del proyecto.
-- Implementación inicial de la base funcional y configuración del backend del proyecto (Django + MongoDB), incluyendo la funcionalidad base de los modulos principales iniciales (Objetivos y Social).
+- Implementación inicial de la base funcional y configuración del backend del proyecto (Django + MongoDB), incluyendo la funcionalidad base de los módulos principales iniciales (Objetivos y Social).
 - Dockerización del proyecto.
 
 Jose:
-- Diseño visual (UI/UX) (mockups) 
+
+- Diseño visual (UI/UX) (mockups)
 
 A partir del sprint 1 toman:
 
