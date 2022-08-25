@@ -21,7 +21,7 @@ _13/06/22_ - V0.3 - Draft con comentarios
   - [Seguimiento y Control](#seguimiento-y-control)
   - [Cierre](#cierre)
 
-## Recursos
+### Recursos
 
 Para poder llevar a cabo un correcto seguimiento se identifican a continuación los elementos de nuestro proyecto que incurren en costes:
 
@@ -36,11 +36,11 @@ Para poder llevar a cabo un correcto seguimiento se identifican a continuación 
 | Dominio web                 | Coste dominio azure                                 |
 | Campaña publicitaria        | Coste de la campaña de lanzamiento de la aplicación |
 
-## Seguimiento
+### Seguimiento
 
 Se llevara a cabo un seguimiento de los costes a dos escalas sobre los recursos especificados en este plan:
 
-### Proyecto
+#### Proyecto
 
 Se desglosarán los costes totales del proyecto en cada una de sus fases:
 
@@ -49,9 +49,9 @@ Se desglosarán los costes totales del proyecto en cada una de sus fases:
 - Desarrollo + Control y Seguimiento
 - Cierre
 
-Al finalizar cada fase se calculará la desviación de coste y se analizará para poder asegurar que el proyecto no se desvie de los costes planificados, asegurando asi que se cumple la planificación inicial de costes.
+Al finalizar cada fase se calculará la desviación de coste y se analizará para poder asegurar que el proyecto no se desvié de los costes planificados, asegurando así que se cumple la planificación inicial de costes.
 
-### Desarrollo
+#### Desarrollo
 
 Se desglosarán los costes en los distintos sprints de desarrollo:
 
@@ -62,11 +62,11 @@ Se desglosarán los costes en los distintos sprints de desarrollo:
 
 Al finalizar cada sprint se calculará la desviación de coste y se tomaran las acciones pertinentes para que el proyecto se mantenga en el rango de costes planificado.
 
-### Herramientas
+#### Herramientas
 
 Para realizar dicho seguimiento se hará uso de excel, automatizando el procesamiento de la información recopilada por las diferentes herramientas de seguimiento y se realizarán automáticamente los cálculos pertinentes.
 
-## Umbrales objetivo
+### Umbrales objetivo
 
 A nivel de fases, se establecen umbrales porcentuales máximos:
 
@@ -84,17 +84,17 @@ Generando en total un margen de emergencia de:
 - **69 h**
 - **1056 €**
 
-## Revision
+### Revisión
 
 Posteriormente realizaremos la fase de análisis y próximas acciones en las auditorías de calidad, pudiéndose aplicar acciones correctivas a consecuencia de los mismos.
 
 Como se especifica en el plan de gestión de la calidad, se llevaran a cabo al final de cada sprint y se recopilarán una serie de datos que nos permitirán conocer el estado actual de los costes del proyecto.
 
-## Estimación Inicial
+### Estimación Inicial
 
-A continuacion se desarrolla una primera estimacion sobre los costes del proyecto:
+A continuación se desarrolla una primera estimación sobre los costes del proyecto:
 
-### Proyecto
+#### Proyecto
 
 A continuación se lista una primera estimación de cada recurso a lo largo del proyecto:
 
@@ -103,7 +103,7 @@ A continuación se lista una primera estimación de cada recurso a lo largo del 
 | Salario Dirección     | 140h × 16 (€/h)                                                                         | 2240 €         |
 | Salario Desarrollo    | 460h × 12 (€/h)                                                                         | 5520 €         |
 | Licencias             | PyCharm, 107.69 (€/Año)                                                                 | 107.69 €       |
-| Equipo                | 2 x (PC 1200€ + Monitor 200€ + Perifericos 100€)                                        | 3000 €         |
+| Equipo                | 2 x (PC 1200€ + Monitor 200€ + Periféricos 100€)                                        | 3000 €         |
 | Despliegue en la nube | 1 (mes) × 81,84 (€/mes)                                                                 | 81,84 €        |
 | Energía consumida     | 0.2157 (€/kWh) × 0,88 (kWh) × 600 (h)                                                   | 113.89 €       |
 | Dominio web           | 1 (€/mes) × 3 meses de desarrollo y revisión                                            | 3 €            |
@@ -111,11 +111,11 @@ A continuación se lista una primera estimación de cada recurso a lo largo del 
 | Lanzamiento           | Evento de lanzamiento (1500€)                                                           | 1500 €         |
 | **Total**             | - - -                                                                                   | **12716,42 €** |
 
-### Desarrollo
+#### Desarrollo
 
 Tomando los 6000 € (500h) destinados al desarrollo, se planifica que se gasten conforme a su duración:
 
-| Fase      | Duracion  | Horas estimadas | Coste stimado |
+| Fase      | Duración  | Horas estimadas | Coste estimado |
 | --------- | --------- | --------------- | ------------- |
 | Diseño    | 2 semanas + ext* | 100 h           | 1320 €        |
 | S1 - MVP  | 3 semanas + ext* | 190 h           | 2400 €        |
@@ -125,13 +125,13 @@ Tomando los 6000 € (500h) destinados al desarrollo, se planifica que se gasten
 
 > ext* = tiempo externo dedicado al desarrollo base del backend y base de datos de la aplicación durante la fase de planificación para poder presentarlo como proyecto de otra asignatura (CBD)
 
-### Seguimiento y Control
+#### Seguimiento y Control
 
 Tras las fases de inicio y planificación se realizarán tareas de seguimiento y control con el rol de dirección.
 
 Se estiman: 55h × 16 (€/h) = **880 €**
 
-### Cierre
+#### Cierre
 
 Tras el desarrollo, el seguimiento y el control se deberá documentar el cierre y la memoria del proyecto, así como, preparar la presentación.
 
