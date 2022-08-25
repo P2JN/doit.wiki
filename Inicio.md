@@ -151,6 +151,9 @@ Ambos integrantes (Pedro y Jose) toman la responsabilidad de:
 - Implementación inicial de la base funcional y configuración del backend del proyecto (Django + MongoDB), incluyendo la funcionalidad base de los modulos principales iniciales (Objetivos y Social).
 - Dockerización del proyecto.
 
+Jose:
+- Diseño visual (UI/UX) (mockups) 
+
 A partir del sprint 1 toman:
 
 Pedro:
