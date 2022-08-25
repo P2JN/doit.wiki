@@ -2,6 +2,11 @@
 
 Esta _wiki_ pretende autocontener toda la información relevante sobre el proyecto software bajo el cual se desarrolla la app _Doit_.
 
+### Instalación, despliegue y contribución
+
+- [Despliegue](https://github.com/P2JN/doit/wiki/Despliegue)
+- [Contribuir](https://github.com/P2JN/doit/wiki/Workflow)
+
 ### Metodología
 
 La **planificación** del proyecto se basa en las guías de gestión de proyectos definidas en el PMBOK v6 y por tanto se basa en la distrubición del mismo en diferentes fases sucesivas e interelacionadas.
@@ -41,7 +46,3 @@ El **desarrollo** del proyecto se lleva acabo siguiendo el flujo iterativo y de 
 
 > El anterior índice no pretende detallar el contenido de los documentos, acceda a los enlaces para poder visualizar indices concretos de contenido de cada página.
 
-### Instalación, despliegue y contribución
-
-- [Despliegue](https://github.com/P2JN/doit/wiki/Despliegue)
-- [Contribuir](https://github.com/P2JN/doit/wiki/Workflow)
