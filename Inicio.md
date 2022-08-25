@@ -50,22 +50,22 @@ Además, bajo la asistencia y apoyo de un asistente virtual que, de forma humana
 
 | ID      | Issue | Nombre        | Descripcion                                                                      |
 | ------- | ----- | ------------- | -------------------------------------------------------------------------------- |
-| **OP1** | #     | **Objetivos** | Gestión de diversos tipos de objetivos para cada usuario                         |
-| **OP2** | #     | **Comunidad** | Gestión de perfiles de usuario y de la interacción social que ocurra entre ellos |
-| **OP3** | #     | **Planning**  | Planificación de sesiones temporales dedicadas a un objetivo                     |
+| **OP1** | #19   | **Objetivos** | Gestión de diversos tipos de objetivos para cada usuario                         |
+| **OP2** | #20   | **Comunidad** | Gestión de perfiles de usuario y de la interacción social que ocurra entre ellos |
+| **OP3** | #21   | **Planning**  | Planificación de sesiones temporales dedicadas a un objetivo                     |
 
 ### Segundarios
 
 | ID      | Issue | Nombre        | Descripcion                                                                                                                                                                       |
 | ------- | ----- | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **OS1** | #     | **Asistente** | Facilitar feedback y recomendaciones de forma humana al usuario en base a los datos recopilados y las acciones realizadas por dicho usuario                                       |
-| **OS2** | #     | **Métricas**  | Recopilación y Análisis de estadísticas en función del desempeño del usuario en sus objetivos (leaderboards, métricas diarias, mensuales y anuales, excedentes, rendimiento, ...) |
+| **OS1** | #22   | **Asistente** | Facilitar feedback y recomendaciones de forma humana al usuario en base a los datos recopilados y las acciones realizadas por dicho usuario                                       |
+| **OS2** | #23   | **Métricas**  | Recopilación y Análisis de estadísticas en función del desempeño del usuario en sus objetivos (leaderboards, métricas diarias, mensuales y anuales, excedentes, rendimiento, ...) |
 
 ### Adicionales
 
 | ID      | Issue | Nombre          | Descripcion                                                                                                                                                                                    |
 | ------- | ----- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **OA1** | #     | **Integración** | Integración con varias APIs de otras aplicaciones para llevar a cabo trackeos automatizados de objetivos relacionados con dichas aplicaciones, (por ejemplo, commits al día/mes/año en github) |
+| **OA1** | #24   | **Integración** | Integración con varias APIs de otras aplicaciones para llevar a cabo trackeos automatizados de objetivos relacionados con dichas aplicaciones, (por ejemplo, commits al día/mes/año en github) |
 
 ## Límites Iniciales
 

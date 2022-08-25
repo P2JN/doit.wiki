@@ -99,7 +99,7 @@ La estructura del backend parte de la division de responsabilidades y el desarro
 - Serializers: Donde se describirá como se deserializara y serializara los objetos python a json.
 - Tests: Donde se almacenaran los test relacionados con el modulo principalmente los test de las views
 - Views: Donde se almacenara el código de los controladores RESTfull relacionados con el modulo sobre todo operaciones CRUD sobre modelos definidos en el archivo models y endpoints personalizados de estos modelos
-Ademas se prevén de paquetes python auxiliares al desarrollo:
+  Ademas se prevén de paquetes python auxiliares al desarrollo:
 - Utils: donde se generará un archivo .py por utilidad requerida. En cada archivo de utilidad se generan funciones ampliamente usadas por los módulos para fomentar la reutilización de código.
 - Auth: donde se generan utilidades necesarias para la autentificación en la aplicación.
 
@@ -190,7 +190,7 @@ Se trata así de hacer que los componentes de interfaz solo hagan uso de la lóg
 La estructura básica del proyecto frontend parte de:
 
 - Carpeta de componentes funcionales siguiendo el las guías de [_Atomic Design_](https://bradfrost.com/blog/post/atomic-web-design/):
-  - Atomos
+  - átomos
   - Moléculas
   - Organismos
   - _Templates_
@@ -219,9 +219,9 @@ La carpeta de componentes está estructurada según las guías de diseño [_Atom
 
 Internamente y mediante el uso de librerías se obtienen componentes funcionales y/o visuales estructurados tal que:
 
-- `Atomos`: Componentes que representan una unidad de información, como un botón, una imagen, un texto, etc.
-- `Moléculas`: Componentes que hacen uso de 2 o 3 atomos para representar un conjunto de información altamente interrelacionado.
-- `Organismos`: Componentes que hacen uso de un conjunto de moléculas y/o atomos para representar información elaborada y relacionada, así como, la interacción del usuario con la misma.
+- `Átomos`: Componentes que representan una unidad de información, como un botón, una imagen, un texto, etc.
+- `Moléculas`: Componentes que hacen uso de 2 o 3 átomos para representar un conjunto de información altamente interrelacionado.
+- `Organismos`: Componentes que hacen uso de un conjunto de moléculas y/o átomos para representar información elaborada y relacionada, así como, la interacción del usuario con la misma.
 - `Templates`: Componentes que hacen uso de un conjunto de organismos para representar un fragmento funcional o un conjunto visual estructurado de la aplicación que se repite numerosas veces en el mismo
 
 ##### Páginas
@@ -318,7 +318,13 @@ Para evitar la implementación de todos los componentes más básicos, se hace u
 
 Para ambos módulos se mantienen ficheros de configuración donde se especifican los valores de ciertos _design tokens_, es decir, valores de espaciados, colores, tamaños, etc.
 
+Con estos módulos se favorece la simplicidad, unicidad, cohesión y robustez del diseño de la app, permitiendo obtener una interfaz limpia, sencilla y fácil de usar.
+
+Se destaca la forma modular y centralizada de estilado, ofreciendo un único punto de verdad, los archivos de configuración y evitando repeticiones de código y de estilos.
+
 ##### Autenticación
+
+- Carpeta: `frontend/src/auth`
 
 La autenticación esta gestionada mediante sesión y token en el backend.
 
@@ -331,6 +337,9 @@ Tanto el usuario activo como ciertos datos de sesión son guardados en el almac�
 Además, el sistema de enrutado consultará al proveedor de autenticación para saber si el usuario está autenticado o no y ofrecer así ciertas páginas solo si existe una sesión activa.
 
 ##### Almacenamiento del estado
+
+- Módulo usado: _react_ / _react context API_
+- Carpeta: `frontend/src/store`
 
 Las aplicaciones dinámicas prevalecen en continuo cambio y ciertos componentes son renderizados y eliminados del _dom_ frecuentemente durante la navegación por las distintas páginas y el uso de las diferentes funcionalidades.
 
@@ -366,28 +375,51 @@ Se consumirá, de forma paralela, el número de notificaciones no leídas y se m
 
 #### Problemas, decisiones y soluciones
 
-...
+##### Almacenamiento de estado personalizado
+
+La necesidad de almacenamiento de notificaciones y variables de sesión conllevó el estudio de la mejor solución a aplicar, se destacan:
+
+- Redux
+- Little State Machine
+- Context API
+
+Tanto _redux_ como _little state machine_ son dependencias adicionales que incluyen mucha más funcionalidad de la que se requiere.
+
+Además, estas dependencias no facilitan el sistema de acceso a los datos y funciones diseñado, no ofrecen _hooks_ unificados y legibles.
+
+Ante la situación anterior y queriendo obtener una solución extendible, manipulable y mantenible se opta por tomar los _hooks_ principales de la _Context API_ de _react_ (_useContext_ y _useReducer_) y añadir una implementación personalizada de un almacén
+de estado.
+
+##### Intercepción de errores y notificaciones
+
+La configuración de axios es definida en un archivo ts estático y por tanto, una vez definida no puede modificarse o sobreescribirse desde dicho archivo.
+
+Ante la necesidad de tomar y manipular variables del almacén de estado e interactuar con las peticiones _http_ de formas diferentes en función del estado de las mismas, (especialmente las variables de sesión), se opta por configurar los interceptores de forma dinámica.
+
+Se mantiene por tanto un archivo de configuración de axios inicial y posteriormente en los componentes funcionales correspondientes se añaden, por cada renderizado general de la app, los interceptores de errores, notificaciones, etc.
 
 ## Modelo visual
 
 Se ha elaborado un conjunto de _wireframes_ para maquetar el modelado visual de los objetivos principales. Sin embargo, estos diseños incluyen funcionalidades y detalles relevantes para los objetivos segundarios y adicionales.
 
+Se sigue el principio de diseño _mobile first_, preeviendo la necesidad de ofrecer una app responsiva para todos los dispositivos y tipos de pantalla.
+
 Puede encontrarse en [figma](https://www.figma.com/file/b1ViArNrGfaJB8vugbbbYZ/Doit-team-library?node-id=411%3A2)
 
 ### OP1 objetivos
 
-[figma](https://www.figma.com/file/b1ViArNrGfaJB8vugbbbYZ/Doit-team-library?node-id=422%3A927)
+[figma OP1](https://www.figma.com/file/b1ViArNrGfaJB8vugbbbYZ/Doit-team-library?node-id=422%3A927)
 
 ![OP1 (1)](https://user-images.githubusercontent.com/47798577/177049340-36b36e90-61e1-425a-bb07-bd42160c39e6.png)
 
 ### OP2 social
 
-[figma](https://www.figma.com/file/b1ViArNrGfaJB8vugbbbYZ/Doit-team-library?node-id=422%3A928)
+[figma OP2](https://www.figma.com/file/b1ViArNrGfaJB8vugbbbYZ/Doit-team-library?node-id=422%3A928)
 
 ![OP2](https://user-images.githubusercontent.com/47798577/177048787-f973c7ea-3161-4d10-bfeb-1b4d283af0be.png)
 
 ### OP3 plan
 
-[figma](https://www.figma.com/file/b1ViArNrGfaJB8vugbbbYZ/Doit-team-library?node-id=422%3A929)
+[figma OP3](https://www.figma.com/file/b1ViArNrGfaJB8vugbbbYZ/Doit-team-library?node-id=422%3A929)
 
 ![OP3](https://user-images.githubusercontent.com/47798577/177048817-24adb77d-5dfc-4deb-b381-d694cb6e0dec.png)
