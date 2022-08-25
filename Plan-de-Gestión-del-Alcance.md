@@ -1,10 +1,5 @@
-## Version
-
-_12/04/22_ - V0.1
-
 ## Índice
 
-- [Version](#version)
 - [Índice](#índice)
 - [Estructura de descomposición del trabajo (EDT)](#estructura-de-descomposición-del-trabajo-edt)
   - [Planificación](#planificación)
@@ -28,14 +23,14 @@ La carga de trabajo del proyecto está dividida en cuatro campos:
 
 ### Planificación
 
-Basandonos en el modelo de gestión de proyectos del PMBOK, se definen:
+Basándonos en el modelo de gestión de proyectos del PMBOK, se definen:
 
-- Plan de gestión de alcance
-- Plan de gestion de cronograma
-- Plan de gestión de calidad
-- Plan de gestión de costes
-- Plan de gestión de usuarios piloto
-- Plan de gestión de la integracion
+- Plan de gestión de [alcance](https://github.com/P2JN/doit/wiki/Plan-de-Gesti%C3%B3n-del-Alcance)
+- Plan de gestión de [cronograma](https://github.com/P2JN/doit/wiki/Plan-de-Gesti%C3%B3n-del-Cronograma)
+- Plan de gestión de [calidad](https://github.com/P2JN/doit/wiki/Plan-de-Gesti%C3%B3n-de-la-Calidad)
+- Plan de gestión de [costes](https://github.com/P2JN/doit/wiki/Plan-de-Gesti%C3%B3n-de-los-Costes)
+- Plan de gestión de [interesados](https://github.com/P2JN/doit/wiki/Plan-de-Gesti%C3%B3n-de-los-Interesados)
+- Plan de gestión de la [integración](https://github.com/P2JN/doit/wiki/Plan-de-Gesti%C3%B3n-de-la-Integraci%C3%B3n)
 
 ### Definición y diseño
 
@@ -46,14 +41,15 @@ El conjunto de requisitos y casos de uso conformará el backlog del proyecto.
 Se elaboraran versiones iniciales, sujetas a cambio, de los siguientes artefactos:
 
 - Casos de uso y requisitos (issues)
-  - Historias de usuario
-  - Lista de requisitos
+  - [Historias de usuario](https://github.com/orgs/P2JN/projects/1/views/13)
 - Diseño conceptual
-  - UML
-  - UI/UX Mockups
-- Diseño arquitectonico
+  - [UML](https://github.com/P2JN/doit/wiki/Dise%C3%B1o#modelo-conceptual)
+- Diseño [modular](https://github.com/P2JN/doit/wiki/Dise%C3%B1o#modelo-modular)
+- Diseño [arquitectónico](https://github.com/P2JN/doit/wiki/Dise%C3%B1o#modelo-arquitect%C3%B3nico)
   - Tecnologías a usar
   - Interfaces de conexión
+- Diseño visual
+  - UI/UX [Mockups](https://github.com/P2JN/doit/wiki/Dise%C3%B1o#modelo-visual) en [figma](https://www.figma.com/file/b1ViArNrGfaJB8vugbbbYZ/Doit-team-library?node-id=411%3A2)
 
 ### Desarrollo
 
@@ -65,7 +61,7 @@ El desarrollo consistirá en la implementación de:
 
 - casos de uso core
 - casos de uso transversales
-- casos de uso segundarios
+- casos de uso secundarios
 - casos de uso adicionales
 - correcciones, propuestas y mejoras
 
@@ -77,16 +73,16 @@ En cada sprint se realizará:
 
 ### Seguimiento
 
-Cumpliendo con el plan de calidad y la metodoligía de desarrollo SCRUM, se seguirá el proceso de reporte de la calidad del proyecto elaborando, para cada sprint:
+Cumpliendo con el plan de calidad y la metodología de desarrollo SCRUM, se seguirá el proceso de reporte de la calidad del proyecto elaborando, para cada sprint:
 
 - Sprint Review
   - Reporte de calidad
-  - Metricas
-  - Analisis del progreso
+  - Métricas
+  - Análisis del progreso
 - Sprint retrospective
-  - Analisis del desempeño
+  - Análisis del desempeño
   - Indice de felicidad
-- Proximas acciones
+- Próximas acciones
   - Buenas practicas
   - Lista de defectos
   - Toma de decisiones
@@ -97,16 +93,16 @@ La memoria del proyecto debe incluir los siguientes elementos:
 
 - Introducción al proyecto
 - Planificación
-  - Metodologia
+  - Metodología
   - Planes de gestión / dirección
 - Alcance
 - Cronograma
 - Costes
 - Diseño
   - Backlog
-  - UI / UX
-  - Modelado conceptual y relacional
+  - Modelado conceptual
   - Arquitectura
+  - UI / UX
 - Desarrollo
   - Documentación de cada sprint
   - Reportes de calidad
@@ -121,13 +117,13 @@ Dichos elementos deberán estar acompañados de explicaciones y discursos narrat
 
 ## Diccionario de la EDT
 
-El diccionario de la EDT esta compuesto por los propios issues de github y podrá ser consultada en detalle en el backlog del proyecto.
+El diccionario de la EDT esta compuesto por los propios issues de github y podrá ser consultada en detalle en el [backlog del proyecto](https://github.com/orgs/P2JN/projects/1).
 
 ## Criterios de aceptación del alcance
 
 ### Documentación del proyecto
 
-La documentación del proyecto será revisada de forma continua e iterativa, dandose por completada cuando todos los integrantes del equipo lo consideren.
+La documentación del proyecto será revisada de forma continua e iterativa, dándose por completada cuando todos los integrantes del equipo lo consideren.
 
 ### Requisitos del producto
 
