@@ -17,37 +17,37 @@ _09/06/22_ - V0.2
     - [Internas](#internas)
     - [Revisiones con el tutor](#revisiones-con-el-tutor)
 
-## Introducción
+### Introducción
 
 El plan de gestión del cronograma pretende ser simple, eficaz y ágil, por tanto, se propone el uso de herramientas informáticas sencillas y directas que evitan sobrecargar la gestión temporal del proyecto.
 
-## Herramientas
+### Herramientas
 
 Se proponen:
 
-### Github Milestones
+#### Github Milestones
 
 Donde se establecerán los limites temporales de realización de las iteraciones y sprints del proyecto.
 
-Gracias a nuestra gestión del alcance, basada en github issues, se puede realizar una asignación rápida y versatil de las tareas a las diferentes milestones del proyecto.
+Gracias a nuestra gestión del alcance, basada en github issues, se puede realizar una asignación rápida y versátil de las tareas a las diferentes milestones del proyecto.
 
 Además, teniendo en cuenta las estimaciones temporales, dichas asignaciones pueden ser realizadas con coherencia.
 
 En caso de que se necesiten reasignaciones, solo habrá que cambiar la milestone de la tarea y pasarla a la correspondiente.
 
-### Github review issues
+#### Github review issues
 
-En los issues de revisión se expondrán los cambios de planificación temporal, el cumplimiento del cronograma y métricas de analisis del progreso temporal del proyecto.
+En los issues de revisión se expondrán los cambios de planificación temporal, el cumplimiento del cronograma y métricas de análisis del progreso temporal del proyecto.
 
-### Google Calendar
+#### Google Calendar
 
-Mantenemos un calendario en el que se gestionan las reuniones del equipo internas y con el tutor del proyeto. Además se incluyen fechas y tareas importantes cuando se considera neceario.
+Mantenemos un calendario en el que se gestionan las reuniones del equipo internas y con el tutor del proyecto. Además se incluyen fechas y tareas importantes cuando se considera necesario.
 
-## Gestión del Cronograma
+### Gestión del Cronograma
 
 Principalmente, para la organización temporal del proyecto se tienen en cuenta dos tipos de procesos de gestión.
 
-### Milestones
+#### Milestones
 
 Previamente a la planificación, se establecieron fechas límite para el inicio y la planificación del proyecto:
 
@@ -70,12 +70,12 @@ Durante el desarrollo, en las reuniones de planificación de los sprints se toma
 
 Si en la reunión de revisión existen tareas que no han podido ser completadas, se discuten y se re-planifican para uno de los siguientes sprints.
 
-### Reuniones
+#### Reuniones
 
 Las reuniones pueden consultarse en nuestro
 [Calendario](https://calendar.google.com/calendar/embed?src=d7mnp2lnvn0fqk7aah2gc3vk40%40group.calendar.google.com&ctz=Europe%2FMadrid)
 
-#### Internas
+##### Internas
 
 Inicialmente, se establecen reuniones internas periódicas siguiendo la metodología SCRUM.
 
@@ -87,9 +87,9 @@ Adicionalmente, tanto en la planificación como en el desarrollo y control de la
 
 - Sprint Dailies: Flexibles, idealmente cada día
 
-#### Revisiones con el tutor
+##### Revisiones con el tutor
 
 Durante el inicio y planificación se han realizado reuniones de revisión / información con el tutor.
 
 - Al finalizar la planificación se programa una reunión de revisión formal con el tutor.
-- Durante el desarrollo se preeveen reuniones de revisión para cada sprint.
+- Durante el desarrollo se prevén reuniones de revisión para cada sprint.
