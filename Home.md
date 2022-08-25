@@ -4,7 +4,7 @@ Esta _wiki_ pretende autocontener toda la información relevante sobre el proyec
 
 ### Instalación, despliegue y contribución
 
-- [Despliegue](https://github.com/P2JN/doit/wiki/Despliegue)
+- [Instalación y despliegue](https://github.com/P2JN/doit/wiki/Despliegue)
 - [Contribuir](https://github.com/P2JN/doit/wiki/Workflow)
 
 ### Metodología
