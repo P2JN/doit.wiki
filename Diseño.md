@@ -191,17 +191,17 @@ Tras investigar la problemática se encontró que la lógica de los modelViewSet
 Otro inconveniente fue la implementación del sistema de recomendaciones, ya que buscábamos unas recomendaciones lo más precisas posibles sin que estas afectaran demasiado al rendimiento de la aplicación.
 Por ello se decidió limitar las consultas a base de datos accediendo a un número limitado de datos y siempre priorizando los más actuales. Además se procurará solicitar los datos necesarios a base de datos y después operar sobre los mismos para evitar usar muchas querys que pidan elementos similares.
 
-### Frontend
+## Frontend
 
-#### Intro
+### Intro
 
 El _frontend_ de la aplicación se basa en una SPA ( _Single Page Application_ ) implementada mediante _react_, una ampliamente conocida libería para desarrollar _UIs_ dinámicas muy interactivas.
 
 Además todo el código será escrito en _typescript_ fomentando así una base de código más limpia, fiable, mantenible y legible mediante la definición y uso de tipos.
 
-Para la arquitectura de la app se hace y hará uso de muchos modulos, liberías y componentes que facilitan una estructura modular basada en las guías del diseño atómico, la separación de responsabilidades y el principio _DRY_ ( _Do not Repeat Yourself_ )
+Para la arquitectura de la app se hace y hará uso de muchos módulos, liberías y componentes que facilitan una estructura modular basada en las guías del diseño atómico, la separación de responsabilidades y el principio _DRY_ ( _Do not Repeat Yourself_ )
 
-Se trata así de hacer que los componentes de interfaz solo hagan uso de la lógica externa implementada en los citados servicios o configuraciones, consiguiendo una separación de responabilidades entre la gestión lógica de los datos y la visualización de los mismos.
+Se trata así de hacer que los componentes de interfaz solo hagan uso de la lógica externa implementada en los citados servicios o configuraciones, consiguiendo una separación de responsabilidades entre la gestión lógica de los datos y la visualización de los mismos.
 
 > La arquitectura y los subsistemas son detallados a continuación
 
@@ -209,7 +209,7 @@ Se trata así de hacer que los componentes de interfaz solo hagan uso de la lóg
 
 ![doit-architecture-FrontEnd drawio](https://user-images.githubusercontent.com/61872564/177054110-8abb3510-adaa-42b4-9063-1d881e41f043.png)
 
-#### Subsistemas
+### Subsistemas
 
 La estructura básica del proyecto frontend parte de:
 
@@ -223,7 +223,7 @@ La estructura básica del proyecto frontend parte de:
 - Carpetas anexas para diferentes servicios o configuraciones de las que hará uso la interfaz de usuario
   - `routes`: Configuraciones de enrutado, de forma que el enrutado dinámico de la app pueda ser usado de forma directa
   - `services`:Servicios de obtención de datos mediante llamadas a la API de Django
-  - `types`: Tipos de datos ( _typescript_ ), definidos para facilitar el uso de dichos datos y para preever errores
+  - `types`: Tipos de datos ( _typescript_ ), definidos para facilitar el uso de dichos datos y para prever errores
   - `utils`: Herramientas y funciones útiles y reutilizables en cualquier parte de la app
   - `style`: Configuraciones de estilos y liberías de componentes, para establecer un sistema de diseño y un tema base que se aplica a toda la interfaz
   - `auth`: Configuración y servicios de autenticación, manteniendo y ofreciendo la sesión del usuario además de la posibilidad de acceso y registro en la app
@@ -232,9 +232,9 @@ La estructura básica del proyecto frontend parte de:
   - `errorHandler`: Gestor de errores mediante interceptores de peticiones http
   - `notificationProvider`: Proveedor de notificaciones, hace uso de interceptores y almacenamiento de variables de estado
 
-Cada carpeta corresponde con un módulo o subsistema de la aplicación y contiene un arhivo `index.ts` que define la interfaz de exportación de dicho modulo.
+Cada carpeta corresponde con un módulo o subsistema de la aplicación y contiene un archivo `index.ts` que define la interfaz de exportación de dicho modulo.
 
-##### Componentes funcionales
+#### Componentes funcionales
 
 - Módulos usados: _tailwind_ / _mui_ / _mui-icons_ / _react-slider_ / ...
 - carpeta: `frontend/src/components`
@@ -248,23 +248,23 @@ Internamente y mediante el uso de librerías se obtienen componentes funcionales
 - `Organismos`: Componentes que hacen uso de un conjunto de moléculas y/o átomos para representar información elaborada y relacionada, así como, la interacción del usuario con la misma.
 - `Templates`: Componentes que hacen uso de un conjunto de organismos para representar un fragmento funcional o un conjunto visual estructurado de la aplicación que se repite numerosas veces en el mismo
 
-##### Páginas
+#### Páginas
 
 - carpeta: `frontend/src/pages`
 
-Siguiendo con el trabajo realizado en la carpeta de componentes, se mantine de forma anexa el conjunto de páginas que conforman la aplicación.
+Siguiendo con el trabajo realizado en la carpeta de componentes, se mantiene de forma anexa el conjunto de páginas que conforman la aplicación.
 
 Esta estructura finaliza el seguimiento de las guías de diseño [_Atomic Design_](https://bradfrost.com/blog/post/atomic-web-design/) pero se mantiene de forma separada para agilizar el acceso al desarrollador y facilitar un módulo independiente desde el que importar las páginas.
 
 > Nota: el orden de los _imports_ en los archivos es relevante para la calidad y legibilidad del código
 
-##### Layout
+#### Layout
 
 - carpeta: `frontend/src/layout`
 
 En este módulo se encuentran las configuraciones de estilo y diseño de la estructura base de la app.
 
-Se ofreceran estructuras tales como:
+Se ofrecerán estructuras tales como:
 
 - Barra de navegación
 - Plantilla de página
@@ -272,9 +272,9 @@ Se ofreceran estructuras tales como:
 - Header / Footer
 - Páginas a pantalla completa
 
-Resulta de gran utilidad mantener estas estructuras agenas al resto de componentes para poder, de forma sencilla, visualizar las bases visuales de la app.
+Resulta de gran utilidad mantener estas estructuras ajenas al resto de componentes para poder, de forma sencilla, visualizar las bases visuales de la app.
 
-##### Enrutado dinámico
+#### Enrutado dinámico
 
 - Modulo usado: _React Router v6_
 - Carpeta: `frontend/src/routes`
@@ -285,7 +285,7 @@ Con este módulo, se ha gestionado el enrutado de los recursos que la app ofrece
 
 Para llevar acabo este proceso se ha creado un archivo principal que gestiona las principales _routes_ de la app, correspondiendo principalmente a paginas
 
-##### Servicios de obtención de datos
+#### Servicios de obtención de datos
 
 - Modulos usados: _React Query_ / _Axios_
 - Carpeta: `frontend/src/services`
@@ -298,11 +298,11 @@ Además de la configuración, principalmente el uso de la librería se centra en
 
 _React query_ es una libería de gestión de peticiones mediante _hooks_, funciones que permiten configurar y modularizar el uso de peticiones y la resolución de las mismas, ofreciendo una interfaz sencilla al componente que haga uso de ellas en las que se puede encontrar: errores, estado de la petición, datos obtenidos, etc. de forma asíncrona.
 
-Además ofrece la posibilidad de configurar facilmente funcionalidades como la paginación (y paginación infinita más concretamente) y el refresco de datos.
+Además ofrece la posibilidad de configurar fácilmente funcionalidades como la paginación (y paginación infinita más concretamente) y el refresco de datos.
 
 En los servicios implementados se listan las funciones de peticiones mediante _axios_ y se exportan los _hooks_ que hacen uso de _react query_ para ofrecer la ya mencionada interfaz a los componentes visuales.
 
-##### Tipos de datos
+#### Tipos de datos
 
 - Modulos usados: _Typescript_
 - Carpeta: `frontend/src/types`
@@ -311,11 +311,11 @@ _Typescript_ permite definir los tipos de datos que se usarán en la app, para f
 
 Además, gracias al _intellisense_ y el autocompletado incrementa exponencialmente la experiencia de desarrollo, proporcionando velocidad y atajos a la hora de acceder y hacer uso de los datos.
 
-En la app se definen tipos para los datos que se obtienen mediante la API, así como, para datos y objetos de configuración interna o relacionada con modulos y librerías de las que se hace uso.
+En la app se definen tipos para los datos que se obtienen mediante la API, así como, para datos y objetos de configuración interna o relacionada con módulos y librerías de las que se hace uso.
 
 Adicionalmente, se hace uso de tipos ya existentes y se saca gran partido al _linting_ pudiendo anticipar errores relacionados con el incorrecto uso de funciones mediante parámetros de tipos incorrectos.
 
-##### Útiles
+#### Útiles
 
 - Carpeta: `frontend/src/utils`
 
@@ -331,7 +331,7 @@ Se destacan funciones para:
 - gestión y tratado de la paginación de datos
 - tratado de valores introducidos en formularios antes de ser enviados
 
-##### Estilo y tema
+#### Estilo y tema
 
 - Módulos usados: _mui_ / _tailwind_
 - Carpeta: `frontend/src/styles`
@@ -346,7 +346,7 @@ Con estos módulos se favorece la simplicidad, unicidad, cohesión y robustez de
 
 Se destaca la forma modular y centralizada de estilado, ofreciendo un único punto de verdad, los archivos de configuración y evitando repeticiones de código y de estilos.
 
-##### Autenticación
+#### Autenticación
 
 - Carpeta: `frontend/src/auth`
 
@@ -356,26 +356,26 @@ Para iniciar sesión o registrarse, se hace uso de formularios de autenticación
 
 Una vez la solicitud de inicio de sesión o registro sea respondida, el proveedor de autenticación de la app añade interceptores que detectan la recepción de un token y la guardan en el _localStorage_ del navegador y se encarga de gestionarlo y proveerlo a todas las peticiones _axios_ que se hagan posteriormente.
 
-Tanto el usuario activo como ciertos datos de sesión son guardados en el almacén de estado de la app gracias a los _hooks_ del sistema de alamacenamiento.
+Tanto el usuario activo como ciertos datos de sesión son guardados en el almacén de estado de la app gracias a los _hooks_ del sistema de almacenamiento.
 
 Además, el sistema de enrutado consultará al proveedor de autenticación para saber si el usuario está autenticado o no y ofrecer así ciertas páginas solo si existe una sesión activa.
 
-##### Almacenamiento del estado
+#### Almacenamiento del estado
 
 - Módulo usado: _react_ / _react context API_
 - Carpeta: `frontend/src/store`
 
 Las aplicaciones dinámicas prevalecen en continuo cambio y ciertos componentes son renderizados y eliminados del _dom_ frecuentemente durante la navegación por las distintas páginas y el uso de las diferentes funcionalidades.
 
-Es por ello que se require de la posibilidad de almacenar ciertos valores en variables de estado que prevalecen y son ofrecidas a todos los componentes, sin importar la jerarquía de los mismos.
+Es por ello que se requiere de la posibilidad de almacenar ciertos valores en variables de estado que prevalecen y son ofrecidas a todos los componentes, sin importar la jerarquía de los mismos.
 
 Para el almacenamiento del estado de la app, se hace uso de la API base de react, tomando los hooks _useContext_ y _useReducer_ como la base de una implementación personalizada de un almacén de estado.
 
 Se obtiene así una implementación ligera y sencilla, libre de dependencias, legible y fácil de usar y extender.
 
-Adicionalmente se ofreceran _hooks_ personalizados para acceder a los datos almacenados y a las funciones para añadir, modificar y eliminar los mismos.
+Adicionalmente se ofrecerán _hooks_ personalizados para acceder a los datos almacenados y a las funciones para añadir, modificar y eliminar los mismos.
 
-##### Gestión de errores
+#### Gestión de errores
 
 Para la gestión de errores al realizar peticiones a la API, se hará uso de un componente denominado "manipulador de errores" o _errorHandler_.
 
@@ -385,7 +385,7 @@ De esta forma se unifica la gestión y visualización de errores, evitando tener
 
 Adicionalmente, se proveerá de un componente _error_ que ofrecerá funcionalidad de procesado de errores de tipo _AxiosError_, gestionando el estado, los mensajes de error y el tipo del mismo, para poder así ofrecer un mensaje relevante al usuario.
 
-##### Gestión de notificaciones
+#### Gestión de notificaciones
 
 Para la gestión de notificaciones se realiza un proceso similar al de la gestión de errores, pero con un componente denominado "Proveedor de notificaciones" o _notificationProvider_.
 
@@ -397,9 +397,9 @@ Una vez el usuario abandone la vista todas las notificaciones visualizadas será
 
 Se consumirá, de forma paralela, el número de notificaciones no leídas y se mostrará en el menú de navegación, a la vez que se mantiene el valor en el almacén de estado.
 
-#### Problemas, decisiones y soluciones
+### Problemas, decisiones y soluciones
 
-##### Almacenamiento de estado personalizado
+#### Almacenamiento de estado personalizado
 
 La necesidad de almacenamiento de notificaciones y variables de sesión conllevó el estudio de la mejor solución a aplicar, se destacan:
 
@@ -414,7 +414,7 @@ Además, estas dependencias no facilitan el sistema de acceso a los datos y func
 Ante la situación anterior y queriendo obtener una solución extendible, manipulable y mantenible se opta por tomar los _hooks_ principales de la _Context API_ de _react_ (_useContext_ y _useReducer_) y añadir una implementación personalizada de un almacén
 de estado.
 
-##### Intercepción de errores y notificaciones
+#### Intercepción de errores y notificaciones
 
 La configuración de axios es definida en un archivo ts estático y por tanto, una vez definida no puede modificarse o sobreescribirse desde dicho archivo.
 
