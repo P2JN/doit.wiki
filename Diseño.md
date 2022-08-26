@@ -80,11 +80,11 @@ Para la integración de Postgresql hemos hecho uso de la librería psycopg2 que 
 
 #### Intro
 
-El backend de la aplicación se basa en una api rest implementada mediante el framework python de desarrollo llamado Django, que permite desarrollar una aplicación rápida, segura y escalable de forma sencilla.
+El backend de la aplicación se basa en una APIs rest implementada mediante el framework python de desarrollo llamado Django, que permite desarrollar una aplicación rápida, segura y escalable de forma sencilla.
 
 Para la arquitectura de la aplicación se sigue una estructura por módulos en los que las diferentes funcionalidades de la aplicación se encuentran divididos en paquetes de código python.
-En cada modulo se sigue un patron de diseño ampliamente conocido que es el modelo MVC(Modelo vista controlador). En cada modulo se define el modelo, el controlador y aunque no se implemente una vista para cada modulo, Django esta sirviendo una aplicación react como template para todos los módulos.
-Consiguiendo con esta estructura una mayor simplicidad y division de responsabilidades dentro de la aplicación.
+En cada módulo se sigue un patrón de diseño ampliamente conocido que es el modelo MVC(Modelo vista controlador). En cada módulo se define el modelo, el controlador y aunque no se implemente una vista para cada módulo, Django esta sirviendo una aplicación react como template para todos los módulos.
+Consiguiendo con esta estructura una mayor simplicidad y división de responsabilidades dentro de la aplicación.
 
 > La arquitectura y los subsistemas son detallados a continuación
 
@@ -96,50 +96,51 @@ Consiguiendo con esta estructura una mayor simplicidad y division de responsabil
 
 ##### Organización
 
-La estructura del backend parte de la division de responsabilidades y el desarrollo de funcionalidades independientes de manera modular, por lo tanto se ha llevado a cabo un modulo para cada funcionalidad necesaria en el aplicación, donde se han definido los siguientes elementos:
+La estructura del backend parte de la división de responsabilidades y el desarrollo de funcionalidades independientes de manera modular, por lo tanto se ha llevado a cabo un módulo para cada funcionalidad necesaria en el aplicación, donde se han definido los siguientes elementos:
 
-- Models: Donde se almacenaran los modelos de los documentos relacionados con el modulo
-- Serializers: Donde se describirá como se deserializara y serializara los objetos python a json.
-- Tests: Donde se almacenaran los test relacionados con el modulo principalmente los test de las views
-- Views: Donde se almacenara el código de los controladores RESTfull relacionados con el modulo sobre todo operaciones CRUD sobre modelos definidos en el archivo models y endpoints personalizados de estos modelos
-Ademas se prevén paquetes python auxiliares al desarrollo:
+- Models: Donde se almacenaran los modelos de los documentos relacionados con el módulo
+- Serializers: Donde se describirá como se deserializará y serializará los objetos python a json.
+- Tests: Donde se almacenarán los test relacionados con el módulo, principalmente los test de las views.
+- Views: Donde se almacenará el código de los controladores RESTfull relacionados con el módulo, sobre todo operaciones CRUD sobre modelos definidos en el archivo models y endpoints personalizados de estos modelos
+
+Además se prevén paquetes python auxiliares al desarrollo:
 - Utils: donde se generará un archivo .py por utilidad requerida. En cada archivo de utilidad se generan funciones ampliamente usadas por los módulos para fomentar la reutilización de código.
 - Auth: donde se generan utilidades necesarias para la autentificación en la aplicación.
 
 ##### ModelViewSet
 
-En el desarrollo de las apis de los diferentes modelos se utilizara la librería de Django restframework, que ofrece una utilidad llamada model viewSet la cual implementa de manera sencilla y en pocas lineas de código operaciones CRUD del modelo que se necesite. Ademas ofrece la posibilidad de implementar procesos adicionales personalizados, permitiendo asi alterar o añadir operaciones.
+En el desarrollo de las APIs de los diferentes modelos se utilizará la librería de Django restframework, que ofrece una utilidad llamada model viewSet la cual implementa de manera sencilla y en pocas líneas de código operaciones CRUD del modelo que se necesite. Además ofrece la posibilidad de implementar procesos adicionales personalizados, permitiendo así alterar o añadir operaciones.
 
 ##### Autentificación
 
-En la autentificación se ha tomado la decision de usar la librería allAuth, que nos permitirá una gestión sencilla y rápida de los tokens de las aplicaciones externas y una autentificación más robusta en la aplicación. Para hacer uso de esta librería era necesario el uso de PostgreSQL como base de datos de autentificación.
-Para poder integrar AllAuth al uso de mongoDB se va a realizar una gestión de usuarios personalizada que permita relacionar ambas entidades en todo momento, asi se podrá acceder tanto a los datos de mongo relacionados con el usuario como a los tokens de apis externas.
+En la autentificación se ha tomado la decisión de usar la librería allAuth, que nos permitirá una gestión sencilla y rápida de los tokens de las aplicaciones externas y una autentificación más robusta en la aplicación. Para hacer uso de esta librería era necesario el uso de PostgreSQL como base de datos de autentificación.
+Para poder integrar AllAuth al uso de mongoDB se va a realizar una gestión de usuarios personalizada que permita relacionar ambas entidades en todo momento, así se podrá acceder tanto a los datos de mongo relacionados con el usuario como a los tokens de APIs externas.
 
 ##### Notificaciones
 
-Se realizará un archivo de utilidades donde se implementaran funciones que ofrezcan generación de notificaciones personalizadas en base al usuario.
+Se realizará un archivo de utilidades donde se implementarán funciones que ofrezcan generación de notificaciones personalizadas en base al usuario.
 En cada endpoint en el que se necesite notificar al usuario sobre cualquier información sobre la entidad con la que se este operando, se desarrollara una implementación personalizada del modelViewSet que genere una notificación para el usuario.
 
-Para la integración de esta funcionalidad con el frontend se ha tomado la decision de notificar en tiempo real solo las notificaciones en las que el destinatario sea el mismo que esta interactuando con la aplicación por ejemplo: crear una nueva meta, registrar un progreso..
-En cambio para las notificaciones recibidas por otros usuarios simplemente se almacenaran y cuando el usuario acceda de nuevo podrá apreciar que tiene una notificación nueva ejemplo: un usuario te ha dado like, un usuario te ha seguido...
+Para la integración de esta funcionalidad con el frontend se ha tomado la decisión de notificar en tiempo real solo las notificaciones en las que el destinatario sea el mismo que esta interactuando con la aplicación por ejemplo: crear una nueva meta, registrar un progreso..
+En cambio para las notificaciones recibidas por otros usuarios simplemente se almacenarán y cuando el usuario acceda de nuevo podrá apreciar que tiene notificaciones nuevas por ejemplo: un usuario te ha dado like, un usuario te ha seguido...
 
 ##### Logros
 
-Se desarrollara un archivo de utilidades donde se implementaran funciones que generen una relación entre el usuario y el logro.
+Se desarrollara un archivo de utilidades donde se implementarán funciones que generen una relación entre el usuario y el logro.
 
-Para cada endpoint en el que sea necesario se realizara una implementación personalizada del modelViewSet relacionado con la entidad implicada que llamara a la función que necesite del archivo de utilidades.
+Para cada endpoint en el que sea necesario se realizara una implementación personalizada del modelViewSet relacionado con la entidad implicada que llamará a la función que necesite del archivo de utilidades.
 
-Los logros se generaran en un populate inicial donde se definirán todos los logros de la aplicación, este populate debe realizarse cada vez que se inicien de cero las bases de datos de la aplicación ya que si no se puebla la base de datos de logros podría llevar a situaciones inconsistentes del sistema sobre todo con el front de la aplicación.
+Los logros se generarán en un populate inicial donde se definirán todos los logros de la aplicación. Este populate debe realizarse cada vez que se inicien de cero las bases de datos de la aplicación, ya que si no se puebla la base de datos de logros podría llevar a situaciones inconsistentes del sistema, sobre todo en el front de la aplicación.
 
 ##### Sistema de recomendaciones
 
-Debido a que doit es en gran parte una aplicación en la que el ámbito social se encuentra muy presente, se ha decido desarrollar un sistema de recomendación en python a partir de los datos almacenados en la base de datos de mongoDB. Se pretende principalmente desarrollar recomendaciones de las tres entidades mas importantes de la aplicación:
+Debido a que doit es en gran parte una aplicación en la que el ámbito social se encuentra muy presente, se ha decido desarrollar un sistema de recomendación en python a partir de los datos almacenados en la base de datos de mongoDB. Se pretende principalmente desarrollar recomendaciones de las tres entidades más importantes de la aplicación:
 
 - Users
 - Goals
 - Posts
 
-Para este propósito se pretende desarrollar una serie de endpoints personalizados a los módulos correspondientes a estas entidades, que serian Goals y Social. Estos endpoints solo ofrecerían la operación GET y en ellos se realizara la lógica personalizada necesaria para dar una recomendación en base al usuario y los datos almacenados relacionados con este. Se espera que esta implementación resulte bastante costosa en términos de rendimiento ya que el numero de operaciones a realizar es bastante grande y más debido a las operaciones relaciones sobre mongoDb, las cuales resultan muy costosas debido a que es una base de datos noSQL. Por ello se van a limitar estas operaciones de base de datos para que solo consulte un numero limitado de datos y siempre priorizando los datos más actualizados.
+Para este propósito se pretende desarrollar una serie de endpoints personalizados a los módulos correspondientes a estas entidades, que serian Goals y Social. Estos endpoints solo ofrecerían la operación GET y en ellos se realizará la lógica personalizada necesaria para dar una recomendación en base al usuario y los datos almacenados relacionados con este. Se espera que esta implementación resulte bastante costosa en términos de rendimiento ya que el número de operaciones a realizar es bastante grande y más debido a las operaciones relaciones sobre mongoDb, las cuales resultan muy costosas debido a que es una base de datos noSQL. Por ello se van a limitar estas operaciones de base de datos para que solo consulte un número limitado de datos y siempre priorizando los datos más actualizados.
 
 ##### Gestión de permisos
 
@@ -147,18 +148,18 @@ Para la gestión de permisos se va a seguir una estructura por interceptores de 
 
 Se pretende desarrollar/utilizar interceptores de seguridad generales para todas las vistas de dos tipos:
 
-- IsAuthenticated: Este es interceptor ya posee Django Rest Framework el cual permite comprobar si el usuario que accede al endpoint esta logeado.
-- IsOwnerOrReadOnly: Este interceptor sera un interceptor personalizado que comprobará si el usuario tiene permisos para operar con el recurso al que esta intentando acceder.
+- IsAuthenticated: Este es un interceptor que ya posee Django Rest Framework el cual permite comprobar si el usuario que accede al endpoint esta logeado.
+- IsOwnerOrReadOnly: Este interceptor será un interceptor personalizado que comprobará si el usuario tiene permisos para operar con el recurso al que está intentando acceder.
 
-Por ultimo se desarrollarán mas interceptores personalizados según la necesidades de especiales de los endpoints, ya que es posible que muchos de ellos posean una lógica compleja o diferente a los de la mayoría en cuanto a permisos.
+Por último se desarrollarán más interceptores personalizados según la necesidades especiales de los endpoints, ya que es posible que en cuanto a permisos muchos de ellos posean una lógica compleja o diferente a los de la mayoría.
 
 ##### Integración con aplicaciones de terceros
 
-Con el uso y la adaptación de la librería de AllAuth pretendemos poder autentificarnos en apis externas de terceros, para poder acceder a información extra sobre el usuario y ofrecer otros métodos de login como es el login a través de google.
+Con el uso y la adaptación de la librería de AllAuth pretendemos poder autentificarnos en APIs externas de terceros, para poder acceder a información extra sobre el usuario y ofrecer otros métodos de login como es el login a través de google.
 
-Sobre todo AllAuth nos ofrece una gestión del token completamente automatizada ya que la librería se encargaría de solicitarlo, almacenarlo, refrescarlo.. Ademas se integra muy bien con la autentificación nativa de Django.
+Sobre todo AllAuth nos ofrece una gestión del token completamente automatizada ya que la librería se encargaría de solicitarlo, almacenarlo, refrescarlo.. Además se integra muy bien con la autentificación nativa de Django.
 
-Para implementar la integración con otras aplicaciones se harán uso de estos tokens pudiéndose acceder a ellos a traves de la relación con el usuario desde las vistas que los necesiten.
+Para implementar la integración con otras aplicaciones se harán uso de estos tokens pudiéndose acceder a ellos a través de la relación con el usuario desde las vistas que los necesiten.
 
 Además se prevé almacenar gran parte de esta información para aconsejar al usuario y ofrecer diversas métricas.
 
@@ -166,20 +167,22 @@ Además se prevé almacenar gran parte de esta información para aconsejar al us
 
 ##### AllAuth
 
-AllAuth es uno de los mayores inconvenientes en el backend, aunque sea una librería muy completa tiene muchas incompatibilidades debido a que su uso esta pensado para un sistema Django usando una base relacional y sin APIRest.
+AllAuth es uno de los mayores inconvenientes en el backend aunque esta sea una librería muy completa tiene muchas incompatibilidades debido a que su uso esta pensado para un sistema Django usando una base relacional y sin APIRest.
 
-A pesar de estas dificultades AllAuth es la única librería que nos ofrece tantas facilidades para integrar con tantos sistemas externos diferentes, por tanto se decidió usar PostgresSQL para almacenar toda la información de autentificación y mongo para almacenar el resto de datos. Para la incompatibilidad de AllAuth con las APIRest se usara una librería llamada dj-rest-auth que adapta la autentificación de allAuth a rest.
+A pesar de estas dificultades AllAuth es la única librería que ofrece múltiples facilidades para integrar con tantos sistemas externos diferentes,
+debido a esto se decidió usar PostgresSQL para almacenar toda la información de autentificación y MongoDB para almacenar el resto de datos.
+Además para la incompatibilidad de AllAuth con las APIRest se usará una librería llamada dj-rest-auth que adapta la autentificación de allAuth a rest.
 
 ##### Notificaciones personalizables y poco invasivas
 
-La implementación de las notificaciones resulta problemática ya que para notificar de la modificación de una entidad/recurso es necesario alterar la lógica que sieguen las operaciones CRUD y añadir código. Se decidió implementarlo de la forma mas sencilla y reutilizable que se pudiera pero sin perder ese grado de personalización que queríamos obtener en las notificaciones.
+La implementación de las notificaciones resulta problemática, ya que para notificar de la modificación de una entidad o recurso es necesario alterar la lógica que siguen las operaciones CRUD y añadir código. Por tanto se decidió implementarlo de la forma más sencilla y reutilizable que se pudiera pero sin perder ese grado de personalización que queríamos obtener en las notificaciones.
 
-Tras investigar la problemática se encontró que la lógica de los modelViewSet podia ser sobrescrita permitiéndonos asi hacer una modificación menos invasiva a las operaciones CRUD de los diferentes modelos.
+Tras investigar la problemática se encontró que la lógica de los modelViewSet podía ser sobrescrita permitiéndonos así hacer una modificación menos invasiva a las operaciones CRUD de los diferentes modelos.
 
 ##### Operaciones costosas en las recomendaciones
 
-Otro inconveniente fue la implementación del sistema de recomendaciones ya que buscábamos unas recomendaciones lo mas precisas posibles sin que afectara al mucho al rendimiento de la aplicación.
-Por ello se decidió limitar las consultas a base de datos accediendo a un numero limitado de datos y siempre priorizando los mas actuales. Además se procurara solicitar los datos necesarios a base de datos y después operar sobre los mismos para evitar muchas querys que pidan elementos similares.
+Otro inconveniente fue la implementación del sistema de recomendaciones, ya que buscábamos unas recomendaciones lo más precisas posibles sin que estas afectaran demasiado al rendimiento de la aplicación.
+Por ello se decidió limitar las consultas a base de datos accediendo a un número limitado de datos y siempre priorizando los más actuales. Además se procurará solicitar los datos necesarios a base de datos y después operar sobre los mismos para evitar usar muchas querys que pidan elementos similares.
 
 ### Frontend
 
