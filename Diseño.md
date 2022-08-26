@@ -176,7 +176,10 @@ La implementación de las notificaciones resulta problemática ya que para notif
 
 Tras investigar la problemática se encontró que la lógica de los modelViewSet podia ser sobrescrita permitiéndonos asi hacer una modificación menos invasiva a las operaciones CRUD de los diferentes modelos.
 
-##### Operaciones pesadas en las recomendaciones
+##### Operaciones costosas en las recomendaciones
+
+Otro inconveniente fue la implementación del sistema de recomendaciones ya que buscábamos unas recomendaciones lo mas precisas posibles sin que afectara al mucho al rendimiento de la aplicación.
+Por ello se decidió limitar las consultas a base de datos accediendo a un numero limitado de datos y siempre priorizando los mas actuales. Además se procurara solicitar los datos necesarios a base de datos y después operar sobre los mismos para evitar muchas querys que pidan elementos similares.
 
 ### Frontend
 
