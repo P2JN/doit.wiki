@@ -16,6 +16,13 @@ Este modelo trata de explicar la modularidad funcional dentro del conjunto de so
 
 ![doit-architecture-Modular drawio](https://user-images.githubusercontent.com/61872564/186482425-1441497a-6bae-4c07-b4e5-f6fc1b03df88.png)
 
+### Módulos
+- Stats: Encargado de calcular y de almacenar las estadística del usuario
+- Asistant: Encargado de generar mensajes para ayudar o dar información relevante a los usuario
+- Goals: Encargado de almacenar y procesar la información relacionada con las metas y los progresos
+- Media: Encargado de almacenar archivos multimedia y para poder relacionarlos con otros modelos 
+- FrontEnd : Encargado de servir el template de React al resto de la aplicación
+
 ## Modelo arquitectónico
 
 [draw.io](https://drive.google.com/file/d/1cbDd7Ve0Kyjpo4pVxfvSPOjJczozmeia/view?usp=sharing)
