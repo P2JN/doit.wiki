@@ -157,3 +157,17 @@ https://docs.google.com/forms/d/e/1FAIpQLSdrFpEe7ctevTzM06bh5_bvrTwVdxHw1wH_27B-
 ```
 
 Fecha de lanzamiento de la encuesta: 21/08/22
+
+### Resultados
+
+| Usabilidad | Estética | Rendimiento | Utilidad |
+| ---------- | -------- | ----------- | -------- |
+| 9          | 9        | 9,6         | 9,2      |
+
+### Bugs 
+Reportados 0
+
+### Sugerencias 
+Reportadas 2
+- Cuando se pone una contraseña demasiado parecida al usuario el mensaje que informa al usuario de ello salta como un error de la app y no debajo de los recuadros de la contraseña como cuando se introduce una demasiado corta.
+- Iconos más grandes o que sean más visibles
