@@ -10,8 +10,8 @@ El proyecto ha sido dockerizado desde su inicio buscando que el CI/CD sea sencil
 - Descargar e instalar [postgress](https://www.postgresql.org/download/)
   - Configurar un usuario [administrador postgress y bd](https://nksistemas.com/crear-usuario-y-base-de-datos-en-postgres/)
 - Instalar [node](https://nodejs.org/es/download/) 
-- Configurar archivo .env introduciendo las siguientes variables según se hayan configurado en pasos anteriores ejemplo:
 - Instalar [docker](https://docs.docker.com/get-docker/)(Opcional)
+- Configurar archivo .env introduciendo las siguientes variables según se hayan configurado en pasos anteriores ejemplo:
 
 MONGO_INITDB_ROOT_USERNAME=root  
 MONGO_INITDB_ROOT_PASSWORD=root  
