@@ -1,10 +1,5 @@
-## Versión
-
-_06/06/22_ - V0.4
-
 ## Índice
 
-- [Versión](#versión)
 - [Índice](#índice)
 - [Estándares de calidad](#estándares-de-calidad)
 - [Elementos de sujetos al plan de calidad](#elementos-de-sujetos-al-plan-de-calidad)
@@ -19,7 +14,7 @@ _06/06/22_ - V0.4
 - [Reporte de calidad](#reporte-de-calidad)
   - [cumplimentación de la plantilla](#cumplimentación-de-la-plantilla)
     - [objetivo del sprint](#objetivo-del-sprint)
-    - [metricas](#metricas)
+    - [métricas](#métricas)
     - [análisis](#análisis)
     - [acciones correctivas](#acciones-correctivas)
 - [Procesos de revisión](#procesos-de-revisión)
@@ -75,20 +70,20 @@ Se realizarán métricas en cuanto a fases del proyecto
 | ------------------------------- | --------------------- | ------------------------------------- | ----------------- |
 | Presupuesto Consumido           | %                     | Gastos totales / Presupuesto          | clockify + excel  |
 | Desviación temporal             | horas                 | horas planificadas - horas computadas | zenhub + clockify |
-| Completitud de la Documentación | capitulos completados | total - total completados             | interna           |
+| Completitud de la Documentación | capítulos completados | total - total completados             | interna           |
 | Artefactos Completados          | artefactos            | nº artefactos - nº completados        | interna           |
 
 ### Sprint
 
-| Métrica                              | Unidad      | Medición                                         | Herramienta       |
-| ------------------------------------ | ----------- | ------------------------------------------------ | ----------------- |
-| Desviación de PHs completados        | PHs         | PHs planificados - PHs completados               | zenhub            |
-| Desviación temporal                  | horas       | horas planificadas - horas computadas            | zenhub + clockify |
-| Presupuesto Consumido                | %           | Gastos totales / Presupuesto                     | clockify + excel  |
-| Tendencia de la calidad del código   | code smells | Tendencia del nº de code smells total            | codacy            |
-| Calidad del código                   | code smells | nº de code smells por cada tipo                  | codacy            |
-| Bugs reportados por usuarios pilotos | nº reportes | Numero de bugs reportados por los usarios piloto | google form       |
-| Valoración cuantitativa del producto | pts 1-10    | Media de las valoraciones de los usuarios piloto | google form       |
+| Métrica                              | Unidad      | Medición                                          | Herramienta       |
+| ------------------------------------ | ----------- | ------------------------------------------------- | ----------------- |
+| Desviación de PHs completados        | PHs         | PHs planificados - PHs completados                | zenhub            |
+| Desviación temporal                  | horas       | horas planificadas - horas computadas             | zenhub + clockify |
+| Presupuesto Consumido                | %           | Gastos totales / Presupuesto                      | clockify + excel  |
+| Tendencia de la calidad del código   | code smells | Tendencia del nº de code smells total             | codacy            |
+| Calidad del código                   | code smells | nº de code smells por cada tipo                   | codacy            |
+| Bugs reportados por usuarios piloto  | nº reportes | Numero de bugs reportados por los usuarios piloto | google form       |
+| Valoración cuantitativa del producto | pts 1-10    | Media de las valoraciones de los usuarios piloto  | google form       |
 
 ## Reporte de calidad
 
@@ -98,18 +93,20 @@ El flujo de cumplimentación del reporte cosiste en rellenar la plantilla de iss
 
 ### cumplimentación de la plantilla
 
-La plantilla puede encontrarse [aqui](https://github.com/P2JN/doit/issues/new?assignees=&labels=review&template=review.md&title=Review+X)
+La plantilla puede encontrarse [aquí](https://github.com/P2JN/doit/issues/new?assignees=&labels=review&template=review.md&title=Review+X)
+
+[Hoja de cálculo](https://docs.google.com/spreadsheets/d/1cyElJffM4sx78WEbIoMl_HFGFOvduX55lYI-2EnaM2I/edit?usp=sharing) para la automatización de los cálculos
 
 #### objetivo del sprint
 
 1. se toman los objetivos del sprint y se indica si han sido completados o no
 
-#### metricas
+#### métricas
 
 1. consultar los proveedores de métricas automáticas
 2. rellenar las métricas recabadas en el sprint review
-3. calculos de tendencias / varianzas automatizadas (excell)
-4. introducir imagenes de tendencias
+3. cálculos de tendencias / varianzas automatizadas (excel)
+4. introducir imágenes de tendencias
 
 #### análisis
 
@@ -120,7 +117,7 @@ Tras la recolecta de métricas se realiza:
 
 #### acciones correctivas
 
-Tras el analisis de metricas se podran definir acciones correctivas a tomar:
+Tras el análisis de métricas se podrán definir acciones correctivas a tomar:
 
 1. Identificar los motivos de riesgo
 2. Propuesta de acciones correctivas
@@ -151,13 +148,16 @@ Se llevara a cabo el siguiente proceso de análisis del desarrollo:
 
 Se llevara a cabo las siguientes medidas para asegurar la calidad del código:
 
-- Se revisaran semanalmente las métricas de calidad de código de codacy generando tareas para la solución de los code smeels importantes
+- Se revisaran semanalmente las métricas de calidad de código de codacy generando tareas para la solución de los code smells importantes
 - Se realizara revisión por pares de las pull request donde la persona asignada como revisor deberá comprobar si el código cumple la calidad esperada pudiendo solicitar cambios en la misma
+- Se hará uso de módulos de formato para el formateo automático del código tales como _prettier_
+- Se hará uso de módulos de _linting_ para comprobar si el código cumple con normas de código predefinidas, por ejemplo _eslint_.
+- En el frontend se gestionara el orden y la organización de los _imports_ de cada archivo.
 
 ### servicios desplegados
 
 Se llevara a cabo las siguientes medidas para asegurar la calidad de los servicios desplegados:
 
-- Revisión continua de los usuarios piloto en cada relase, pudiendo poner incidencias en github si fuera necesario
-- Testeo de las funcionalidades de la aplicación, a través de test ejecutados por la herramienta de integración continua de github
+- Revisión continua de los usuarios piloto en cada release, pudiendo poner incidencias en github si fuera necesario
+- Probar las funcionalidades de la aplicación, a través de tests ejecutados por la herramienta de integración continua de github
 - Revisión continua de los desarrolladores
